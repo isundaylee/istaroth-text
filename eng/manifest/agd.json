@@ -533,7 +533,7 @@
     "id": 153036648332328,
     "relative_path": "agd_creature/153036648332328_CODEX_SUBTYPE_ANIMAL.txt",
     "min_version": "1.4",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_creature",
@@ -557,7 +557,7 @@
     "id": 20075174380011,
     "relative_path": "agd_creature/20075174380011_CODEX_SUBTYPE_BEAST.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_creature",
@@ -581,7 +581,7 @@
     "id": 176378100210842,
     "relative_path": "agd_creature/176378100210842_CODEX_SUBTYPE_ELEMENTAL.txt",
     "min_version": "1.4",
-    "max_version": "6.3"
+    "max_version": "7.2"
   },
   {
     "category": "agd_creature",
@@ -2494,6 +2494,78 @@
     "relative_path": "agd_quest/7020_Black_Feathers_Scattered_at_Parting.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Trial of the Usurper",
+    "id": 7023,
+    "relative_path": "agd_quest/7023_Trial_of_the_Usurper.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Thunder and Eternity",
+    "id": 7025,
+    "relative_path": "agd_quest/7025_Thunder_and_Eternity.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Nature and Wisdom",
+    "id": 7026,
+    "relative_path": "agd_quest/7026_Nature_and_Wisdom.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Fire and War",
+    "id": 7027,
+    "relative_path": "agd_quest/7027_Fire_and_War.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Knocking at the Door to the Final Act",
+    "id": 7028,
+    "relative_path": "agd_quest/7028_Knocking_at_the_Door_to_the_Final_Act.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Wind and Freedom",
+    "id": 7029,
+    "relative_path": "agd_quest/7029_Wind_and_Freedom.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Like Melting Snow",
+    "id": 7030,
+    "relative_path": "agd_quest/7030_Like_Melting_Snow.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Step Toward the Future",
+    "id": 7031,
+    "relative_path": "agd_quest/7031_A_Step_Toward_the_Future.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Missing title (0)",
+    "id": 7038,
+    "relative_path": "agd_quest/7038_Missing_title_0.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -10169,6 +10241,14 @@
   },
   {
     "category": "agd_quest",
+    "title": "Banners of the Northwind",
+    "id": 70098,
+    "relative_path": "agd_quest/70098_Banners_of_the_Northwind.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "The Wind Has Ceased",
     "id": 70099,
     "relative_path": "agd_quest/70099_The_Wind_Has_Ceased.txt",
@@ -10246,6 +10326,70 @@
     "relative_path": "agd_quest/70123_Lost_in_the_Snow.txt",
     "min_version": "1.4",
     "max_version": "1.4"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Firm as the Bedrock",
+    "id": 70131,
+    "relative_path": "agd_quest/70131_Firm_as_the_Bedrock.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Toast to Tomorrow",
+    "id": 70132,
+    "relative_path": "agd_quest/70132_A_Toast_to_Tomorrow.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Thunder Purges All Spite",
+    "id": 70133,
+    "relative_path": "agd_quest/70133_Thunder_Purges_All_Spite.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "From Trees to a Forest",
+    "id": 70134,
+    "relative_path": "agd_quest/70134_From_Trees_to_a_Forest.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Wall of Ships",
+    "id": 70135,
+    "relative_path": "agd_quest/70135_A_Wall_of_Ships.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Embers Never Fade",
+    "id": 70136,
+    "relative_path": "agd_quest/70136_Embers_Never_Fade.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Born Toward the Flame",
+    "id": 70137,
+    "relative_path": "agd_quest/70137_Born_Toward_the_Flame.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Companions on the Frost Road",
+    "id": 70138,
+    "relative_path": "agd_quest/70138_Companions_on_the_Frost_Road.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -17977,6 +18121,14 @@
   },
   {
     "category": "agd_quest",
+    "title": "Stress-B-Gone Gaming",
+    "id": 75676,
+    "relative_path": "agd_quest/75676_Stress-B-Gone_Gaming.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "Priorities First",
     "id": 76000,
     "relative_path": "agd_quest/76000_Priorities_First.txt",
@@ -19449,6 +19601,22 @@
   },
   {
     "category": "agd_quest",
+    "title": "Awake and Sing, Ye Sleepers in the Dust",
+    "id": 77113,
+    "relative_path": "agd_quest/77113_Awake_and_Sing_Ye_Sleepers_in_the_Dust.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Hatred, and the Throne of Those Who Hate",
+    "id": 77114,
+    "relative_path": "agd_quest/77114_Hatred_and_the_Throne_of_Those_Who_Hate.txt",
+    "min_version": "7.0",
+    "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
     "title": "A Sprout Without a Gardener",
     "id": 77115,
     "relative_path": "agd_quest/77115_A_Sprout_Without_a_Gardener.txt",
@@ -19462,6 +19630,14 @@
     "relative_path": "agd_quest/77116_Transplanted_From_Yesterday_to_Tomorrow.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Borrowing a Gold Coin From a Portrait",
+    "id": 77118,
+    "relative_path": "agd_quest/77118_Borrowing_a_Gold_Coin_From_a_Portrait.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19513,11 +19689,51 @@
   },
   {
     "category": "agd_quest",
+    "title": "To the Kristall City",
+    "id": 77134,
+    "relative_path": "agd_quest/77134_To_the_Kristall_City.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Where Scales and Calamitous Crystals Remain",
+    "id": 77135,
+    "relative_path": "agd_quest/77135_Where_Scales_and_Calamitous_Crystals_Remain.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Let Not All Rivers Run Dry",
+    "id": 77136,
+    "relative_path": "agd_quest/77136_Let_Not_All_Rivers_Run_Dry.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "Like a Land Where the Tide’s Song Whispers",
     "id": 77137,
     "relative_path": "agd_quest/77137_Like_a_Land_Where_the_Tides_Song_Whispers.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Walls That Once Withstood Darkness",
+    "id": 77140,
+    "relative_path": "agd_quest/77140_Walls_That_Once_Withstood_Darkness.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Tower That Once Surveyed Battlefields",
+    "id": 77141,
+    "relative_path": "agd_quest/77141_A_Tower_That_Once_Surveyed_Battlefields.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19545,11 +19761,35 @@
   },
   {
     "category": "agd_quest",
+    "title": "Through the Star-Piercing Valley",
+    "id": 77145,
+    "relative_path": "agd_quest/77145_Through_the_Star-Piercing_Valley.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Days of Old Were Days of Snow",
+    "id": 77146,
+    "relative_path": "agd_quest/77146_The_Days_of_Old_Were_Days_of_Snow.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "Forested Snowfield",
     "id": 77148,
     "relative_path": "agd_quest/77148_Forested_Snowfield.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Penumbral Escape",
+    "id": 77155,
+    "relative_path": "agd_quest/77155_Penumbral_Escape.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19569,6 +19809,46 @@
   },
   {
     "category": "agd_quest",
+    "title": "Restoring the Severed Lifeline",
+    "id": 77176,
+    "relative_path": "agd_quest/77176_Restoring_the_Severed_Lifeline.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Path Beyond the Fallen Rocks",
+    "id": 77177,
+    "relative_path": "agd_quest/77177_A_Path_Beyond_the_Fallen_Rocks.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Premature Burial",
+    "id": 77178,
+    "relative_path": "agd_quest/77178_Premature_Burial.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Let There Be Light in the Depths",
+    "id": 77179,
+    "relative_path": "agd_quest/77179_Let_There_Be_Light_in_the_Depths.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Precarious Perch",
+    "id": 77180,
+    "relative_path": "agd_quest/77180_A_Precarious_Perch.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "Just Like a Snowball",
     "id": 77185,
     "relative_path": "agd_quest/77185_Just_Like_a_Snowball.txt",
@@ -19582,6 +19862,22 @@
     "relative_path": "agd_quest/77187_Like_a_Land_Where_the_Tides_Song_Surrounds.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "To \"Convey\" Cinema",
+    "id": 77188,
+    "relative_path": "agd_quest/77188_To_Convey_Cinema.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Into the Tower's Shadow",
+    "id": 77192,
+    "relative_path": "agd_quest/77192_Into_the_Towers_Shadow.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19609,6 +19905,14 @@
   },
   {
     "category": "agd_quest",
+    "title": "Into the Valley's Shadow",
+    "id": 77205,
+    "relative_path": "agd_quest/77205_Into_the_Valleys_Shadow.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "Ever Beneath the Waves",
     "id": 77209,
     "relative_path": "agd_quest/77209_Ever_Beneath_the_Waves.txt",
@@ -19630,6 +19934,30 @@
     "relative_path": "agd_quest/77211_In_the_Tranquility_of_Cycles.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Beasts in a Cage",
+    "id": 77226,
+    "relative_path": "agd_quest/77226_Beasts_in_a_Cage.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Dark Clouds in a Wine Bottle",
+    "id": 77227,
+    "relative_path": "agd_quest/77227_Dark_Clouds_in_a_Wine_Bottle.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Curious Lights",
+    "id": 77229,
+    "relative_path": "agd_quest/77229_Curious_Lights.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19662,6 +19990,78 @@
     "relative_path": "agd_quest/77237_Variations_on_Belyi_and_Chernyi_Schedule.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Beneath Dust and Snow",
+    "id": 77241,
+    "relative_path": "agd_quest/77241_Beneath_Dust_and_Snow.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Citadel of the Ancient Fae",
+    "id": 77248,
+    "relative_path": "agd_quest/77248_Citadel_of_the_Ancient_Fae.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Kristall-Blight Echoes",
+    "id": 77250,
+    "relative_path": "agd_quest/77250_Kristall-Blight_Echoes.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Where Dawn and Light Remain",
+    "id": 77251,
+    "relative_path": "agd_quest/77251_Where_Dawn_and_Light_Remain.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Missing title (0)",
+    "id": 77258,
+    "relative_path": "agd_quest/77258_Missing_title_0.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Winner Takes All",
+    "id": 77278,
+    "relative_path": "agd_quest/77278_Winner_Takes_All.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Better a Finch in the Hand",
+    "id": 77304,
+    "relative_path": "agd_quest/77304_Better_a_Finch_in_the_Hand.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "For a Sweeter Future",
+    "id": 77307,
+    "relative_path": "agd_quest/77307_For_a_Sweeter_Future.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Kind Soul Who Brings Bread",
+    "id": 77321,
+    "relative_path": "agd_quest/77321_The_Kind_Soul_Who_Brings_Bread.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19905,11 +20305,91 @@
   },
   {
     "category": "agd_quest",
+    "title": "A Lovely Oasis Holiday",
+    "id": 77677,
+    "relative_path": "agd_quest/77677_A_Lovely_Oasis_Holiday.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Afterglow of a Holiday",
+    "id": 77678,
+    "relative_path": "agd_quest/77678_The_Afterglow_of_a_Holiday.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Potatoes, Hot Soup, and Snowfields...",
+    "id": 77681,
+    "relative_path": "agd_quest/77681_Potatoes_Hot_Soup_and_Snowfields.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Army That Stares Down Winter",
+    "id": 77682,
+    "relative_path": "agd_quest/77682_The_Army_That_Stares_Down_Winter.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Arms and Seals",
+    "id": 77683,
+    "relative_path": "agd_quest/77683_Arms_and_Seals.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Financial Plans",
+    "id": 77684,
+    "relative_path": "agd_quest/77684_Financial_Plans.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Life on the Platform",
+    "id": 77685,
+    "relative_path": "agd_quest/77685_Life_on_the_Platform.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Tsaritsa's Chess Game (II)",
+    "id": 77686,
+    "relative_path": "agd_quest/77686_The_Tsaritsas_Chess_Game_II.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "Carefree Snowball Fight",
     "id": 77688,
     "relative_path": "agd_quest/77688_Carefree_Snowball_Fight.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Product to Remember",
+    "id": 77697,
+    "relative_path": "agd_quest/77697_A_Product_to_Remember.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Forceful Freeze Frames",
+    "id": 77699,
+    "relative_path": "agd_quest/77699_Forceful_Freeze_Frames.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -21206,6 +21686,22 @@
     "relative_path": "agd_character_story/10000133_Sandrone.txt",
     "min_version": "6.7",
     "max_version": "6.7"
+  },
+  {
+    "category": "agd_character_story",
+    "title": "Mitya",
+    "id": 10000136,
+    "relative_path": "agd_character_story/10000136_Mitya.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_character_story",
+    "title": "Valeriy",
+    "id": 10000137,
+    "relative_path": "agd_character_story/10000137_Valeriy.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_character_story",
@@ -23633,6 +24129,38 @@
   },
   {
     "category": "agd_subtitle",
+    "title": "Trial of the Usurper (Cs_ZD_AQ702318_SN)",
+    "id": 198564731494172,
+    "relative_path": "agd_subtitle/198564731494172_Cs_ZD_AQ702318_SN_EN.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Thunder and Eternity (Cs_ZD_AQ702514_SR)",
+    "id": 1390498906552,
+    "relative_path": "agd_subtitle/1390498906552_Cs_ZD_AQ702514_SR_EN.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "A Step Toward the Future (Cs_ZD_AQ703109_ZS_Boy)",
+    "id": 232954663321310,
+    "relative_path": "agd_subtitle/232954663321310_Cs_ZD_AQ703109_ZS_Boy_EN.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "A Step Toward the Future (Cs_ZD_AQ703109_ZS_Girl)",
+    "id": 246043024746754,
+    "relative_path": "agd_subtitle/246043024746754_Cs_ZD_AQ703109_ZS_Girl_EN.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_subtitle",
     "title": "MDAQ001_OPNew_Part1",
     "id": 9167164402989,
     "relative_path": "agd_subtitle/9167164402989_MDAQ001_OPNew_Part1_EN.txt",
@@ -23749,7 +24277,7 @@
     "id": 190325247802077,
     "relative_path": "agd_material_type/190325247802077_MATERIAL_AVATAR.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23757,7 +24285,7 @@
     "id": 137297451086922,
     "relative_path": "agd_material_type/137297451086922_MATERIAL_AVATAR_MATERIAL.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23765,7 +24293,7 @@
     "id": 259653658487469,
     "relative_path": "agd_material_type/259653658487469_MATERIAL_AVATAR_TALENT_MATERIAL.txt",
     "min_version": "6.0",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23773,7 +24301,7 @@
     "id": 95846659994668,
     "relative_path": "agd_material_type/95846659994668_MATERIAL_AVATAR_TRACE.txt",
     "min_version": "4.8",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23789,7 +24317,7 @@
     "id": 76357981033371,
     "relative_path": "agd_material_type/76357981033371_MATERIAL_BGM.txt",
     "min_version": "2.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23809,6 +24337,14 @@
   },
   {
     "category": "agd_material_type",
+    "title": "Change Ornament",
+    "id": 254506843260946,
+    "relative_path": "agd_material_type/254506843260946_MATERIAL_CHANGE_ORNAMENT.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_material_type",
     "title": "Channeller Slab Buff",
     "id": 140638337154095,
     "relative_path": "agd_material_type/140638337154095_MATERIAL_CHANNELLER_SLAB_BUFF.txt",
@@ -23821,7 +24357,7 @@
     "id": 187060639121257,
     "relative_path": "agd_material_type/187060639121257_MATERIAL_CHEST.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23853,7 +24389,7 @@
     "id": 50652477195009,
     "relative_path": "agd_material_type/50652477195009_MATERIAL_CONSUME.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23901,7 +24437,7 @@
     "id": 34779264747244,
     "relative_path": "agd_material_type/34779264747244_MATERIAL_EXCHANGE.txt",
     "min_version": "1.4",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23965,7 +24501,7 @@
     "id": 73639432960531,
     "relative_path": "agd_material_type/73639432960531_MATERIAL_FOOD.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23973,7 +24509,7 @@
     "id": 209254765256800,
     "relative_path": "agd_material_type/209254765256800_MATERIAL_FURNITURE_FORMULA.txt",
     "min_version": "1.5",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23989,7 +24525,7 @@
     "id": 29029886051170,
     "relative_path": "agd_material_type/29029886051170_MATERIAL_GCG_CARD.txt",
     "min_version": "3.3",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24005,7 +24541,7 @@
     "id": 99564974873906,
     "relative_path": "agd_material_type/99564974873906_MATERIAL_GCG_CARD_FACE.txt",
     "min_version": "3.3",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24053,7 +24589,7 @@
     "id": 11779334926657,
     "relative_path": "agd_material_type/11779334926657_MATERIAL_HOME_SEED.txt",
     "min_version": "2.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24109,7 +24645,7 @@
     "id": 63399154400308,
     "relative_path": "agd_material_type/63399154400308_MATERIAL_MUSIC_GAME_BOOK_THEME.txt",
     "min_version": "5.3",
-    "max_version": "6.7"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24117,7 +24653,7 @@
     "id": 143351245270949,
     "relative_path": "agd_material_type/143351245270949_MATERIAL_NAMECARD.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24165,7 +24701,7 @@
     "id": 32423615382224,
     "relative_path": "agd_material_type/32423615382224_MATERIAL_NONE.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24173,7 +24709,7 @@
     "id": 104328083823023,
     "relative_path": "agd_material_type/104328083823023_MATERIAL_NOTICE_ADD_HP.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24189,7 +24725,7 @@
     "id": 29118065750773,
     "relative_path": "agd_material_type/29118065750773_MATERIAL_PHOTOGRAPH_POSE.txt",
     "min_version": "4.7",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24237,7 +24773,7 @@
     "id": 266582649220109,
     "relative_path": "agd_material_type/266582649220109_MATERIAL_QUEST.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24333,7 +24869,7 @@
     "id": 28653025258412,
     "relative_path": "agd_material_type/28653025258412_MATERIAL_TALENT.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24341,7 +24877,7 @@
     "id": 180062287248716,
     "relative_path": "agd_material_type/180062287248716_MATERIAL_TPS_ACCESSORY.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24349,7 +24885,7 @@
     "id": 18641628655805,
     "relative_path": "agd_material_type/18641628655805_MATERIAL_TPS_CLOAK_UPGRADE.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24389,7 +24925,7 @@
     "id": 12519571925331,
     "relative_path": "agd_material_type/12519571925331_MATERIAL_WIDGET.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24398,6 +24934,14 @@
     "relative_path": "agd_material_type/94410589173661_MATERIAL_WOOD.txt",
     "min_version": "1.5",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_material_type",
+    "title": "Worker Notebook",
+    "id": 192486164508250,
+    "relative_path": "agd_material_type/192486164508250_MATERIAL_WORKER_NOTEBOOK.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24413,7 +24957,7 @@
     "id": 0,
     "relative_path": "agd_achievement/0_Wonders_of_the_World.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_achievement",
@@ -24985,11 +25529,27 @@
   },
   {
     "category": "agd_achievement",
-    "title": "Land of Surging Shadows",
+    "title": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "id": 73,
+    "relative_path": "agd_achievement/73_Snezhnaya_Sacred_City_of_Ice_and_Pale_Star_II.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_achievement",
+    "title": "Land of Surging Shadows (I)",
     "id": 70,
-    "relative_path": "agd_achievement/70_Land_of_Surging_Shadows.txt",
+    "relative_path": "agd_achievement/70_Land_of_Surging_Shadows_I.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_achievement",
+    "title": "Land of Surging Shadows (II)",
+    "id": 74,
+    "relative_path": "agd_achievement/74_Land_of_Surging_Shadows_II.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_voiceline",
@@ -25934,6 +26494,22 @@
     "relative_path": "agd_voiceline/10000133_Sandrone.txt",
     "min_version": "6.7",
     "max_version": "6.7"
+  },
+  {
+    "category": "agd_voiceline",
+    "title": "Mitya",
+    "id": 10000136,
+    "relative_path": "agd_voiceline/10000136_Mitya.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_voiceline",
+    "title": "Valeriy",
+    "id": 10000137,
+    "relative_path": "agd_voiceline/10000137_Valeriy.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_voiceline",
@@ -27681,11 +28257,27 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Message / Another Person's Message / A Third Person's Message / ... (GadgetGroup 152002_133721152)",
+    "id": 152002133721152,
+    "relative_path": "agd_talk_group/152002_133721152_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Echoing Conch (GadgetGroup 153001_144001153)",
     "id": 153001144001153,
     "relative_path": "agd_talk_group/153001_144001153_GadgetGroup.txt",
     "min_version": "1.6",
     "max_version": "1.6"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "GadgetGroup - 153002_133721153",
+    "id": 153002133721153,
+    "relative_path": "agd_talk_group/153002_133721153_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -30977,6 +31569,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "GadgetGroup - 71700916_201164004",
+    "id": 71700916201164004,
+    "relative_path": "agd_talk_group/71700916_201164004_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "GadgetGroup - 71700917_201164004",
+    "id": 71700917201164004,
+    "relative_path": "agd_talk_group/71700917_201164004_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Damaged Slate (GadgetGroup 720001_133307720)",
     "id": 720001133307720,
     "relative_path": "agd_talk_group/720001_133307720_GadgetGroup.txt",
@@ -31022,6 +31630,14 @@
     "relative_path": "agd_talk_group/74001_199001074_GadgetGroup.txt",
     "min_version": "2.8",
     "max_version": "2.8"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Message / Transport Bureau Notice / Important Notice / ... (GadgetGroup 74002_133719074)",
+    "id": 74002133719074,
+    "relative_path": "agd_talk_group/74002_133719074_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -34774,6 +35390,14 @@
     "relative_path": "agd_talk_group/17371_NpcGroup.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Charnaya (NpcGroup 17382)",
+    "id": 17382,
+    "relative_path": "agd_talk_group/17382_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -44273,6 +44897,14 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Esfir (NpcGroup 31172)",
+    "id": 31172,
+    "relative_path": "agd_talk_group/31172_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Miyazaki Saburou (NpcGroup 3118)",
     "id": 3118,
     "relative_path": "agd_talk_group/3118_NpcGroup.txt",
@@ -44681,11 +45313,59 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "View the Trial of Usurpation (NpcGroup 31718)",
+    "id": 31718,
+    "relative_path": "agd_talk_group/31718_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "View the Trial of Usurpation (NpcGroup 31719)",
+    "id": 31719,
+    "relative_path": "agd_talk_group/31719_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Murakami (NpcGroup 3172)",
     "id": 3172,
     "relative_path": "agd_talk_group/3172_NpcGroup.txt",
     "min_version": "2.0",
     "max_version": "2.0"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "View the Trial of Usurpation (NpcGroup 31720)",
+    "id": 31720,
+    "relative_path": "agd_talk_group/31720_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "View the Trial of Usurpation (NpcGroup 31721)",
+    "id": 31721,
+    "relative_path": "agd_talk_group/31721_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "View the Trial of Usurpation (NpcGroup 31722)",
+    "id": 31722,
+    "relative_path": "agd_talk_group/31722_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "View the Trial of Usurpation (NpcGroup 31723)",
+    "id": 31723,
+    "relative_path": "agd_talk_group/31723_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -44929,6 +45609,70 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Vuzlev (NpcGroup 3400)",
+    "id": 3400,
+    "relative_path": "agd_talk_group/3400_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Hermi (NpcGroup 3401)",
+    "id": 3401,
+    "relative_path": "agd_talk_group/3401_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Galov (NpcGroup 3402)",
+    "id": 3402,
+    "relative_path": "agd_talk_group/3402_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Yatviag (NpcGroup 3403)",
+    "id": 3403,
+    "relative_path": "agd_talk_group/3403_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Choteborka (NpcGroup 3404)",
+    "id": 3404,
+    "relative_path": "agd_talk_group/3404_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Urkin (NpcGroup 3405)",
+    "id": 3405,
+    "relative_path": "agd_talk_group/3405_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Brynjolf (NpcGroup 3406)",
+    "id": 3406,
+    "relative_path": "agd_talk_group/3406_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Arsenyeva (NpcGroup 3408)",
+    "id": 3408,
+    "relative_path": "agd_talk_group/3408_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Oksana (NpcGroup 3409)",
     "id": 3409,
     "relative_path": "agd_talk_group/3409_NpcGroup.txt",
@@ -45037,7 +45781,7 @@
     "id": 3518,
     "relative_path": "agd_talk_group/3518_NpcGroup.txt",
     "min_version": "7.1",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -45197,7 +45941,7 @@
     "id": 3577,
     "relative_path": "agd_talk_group/3577_NpcGroup.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -45273,11 +46017,1123 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Zurov (NpcGroup 3600)",
+    "id": 3600,
+    "relative_path": "agd_talk_group/3600_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Faisal (NpcGroup 3601)",
+    "id": 3601,
+    "relative_path": "agd_talk_group/3601_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Tarkin (NpcGroup 3602)",
+    "id": 3602,
+    "relative_path": "agd_talk_group/3602_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Zarnov (NpcGroup 3603)",
+    "id": 3603,
+    "relative_path": "agd_talk_group/3603_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Melkin (NpcGroup 3604)",
+    "id": 3604,
+    "relative_path": "agd_talk_group/3604_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Zlakin (NpcGroup 3605)",
+    "id": 3605,
+    "relative_path": "agd_talk_group/3605_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Panambi (NpcGroup 3606)",
+    "id": 3606,
+    "relative_path": "agd_talk_group/3606_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Jincui (NpcGroup 3607)",
+    "id": 3607,
+    "relative_path": "agd_talk_group/3607_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sventold (NpcGroup 3609)",
+    "id": 3609,
+    "relative_path": "agd_talk_group/3609_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Darov (NpcGroup 3610)",
+    "id": 3610,
+    "relative_path": "agd_talk_group/3610_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Slody (NpcGroup 3611)",
+    "id": 3611,
+    "relative_path": "agd_talk_group/3611_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Vermud (NpcGroup 3612)",
+    "id": 3612,
+    "relative_path": "agd_talk_group/3612_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kuty (NpcGroup 3613)",
+    "id": 3613,
+    "relative_path": "agd_talk_group/3613_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Vand (NpcGroup 3614)",
+    "id": 3614,
+    "relative_path": "agd_talk_group/3614_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Neklan (NpcGroup 3615)",
+    "id": 3615,
+    "relative_path": "agd_talk_group/3615_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Perchta (NpcGroup 3616)",
+    "id": 3616,
+    "relative_path": "agd_talk_group/3616_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Lemy (NpcGroup 3617)",
+    "id": 3617,
+    "relative_path": "agd_talk_group/3617_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Waleska (NpcGroup 3618)",
+    "id": 3618,
+    "relative_path": "agd_talk_group/3618_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Gerdisa (NpcGroup 3619)",
+    "id": 3619,
+    "relative_path": "agd_talk_group/3619_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Aldan (NpcGroup 3620)",
+    "id": 3620,
+    "relative_path": "agd_talk_group/3620_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kurlin (NpcGroup 3621)",
+    "id": 3621,
+    "relative_path": "agd_talk_group/3621_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sambor (NpcGroup 3622)",
+    "id": 3622,
+    "relative_path": "agd_talk_group/3622_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Zernaya (NpcGroup 3623)",
+    "id": 3623,
+    "relative_path": "agd_talk_group/3623_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Balsa (NpcGroup 3624)",
+    "id": 3624,
+    "relative_path": "agd_talk_group/3624_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Neleyko (NpcGroup 3625)",
+    "id": 3625,
+    "relative_path": "agd_talk_group/3625_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Oleifr (NpcGroup 3626)",
+    "id": 3626,
+    "relative_path": "agd_talk_group/3626_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sulk (NpcGroup 3627)",
+    "id": 3627,
+    "relative_path": "agd_talk_group/3627_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Noshna (NpcGroup 3628)",
+    "id": 3628,
+    "relative_path": "agd_talk_group/3628_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Esbrand (NpcGroup 3629)",
+    "id": 3629,
+    "relative_path": "agd_talk_group/3629_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Vlast (NpcGroup 3630)",
+    "id": 3630,
+    "relative_path": "agd_talk_group/3630_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Farlov (NpcGroup 3631)",
+    "id": 3631,
+    "relative_path": "agd_talk_group/3631_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Yakun (NpcGroup 3632)",
+    "id": 3632,
+    "relative_path": "agd_talk_group/3632_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Prazhna (NpcGroup 3633)",
+    "id": 3633,
+    "relative_path": "agd_talk_group/3633_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Ravnaya (NpcGroup 3634)",
+    "id": 3634,
+    "relative_path": "agd_talk_group/3634_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sapieha (NpcGroup 3635)",
+    "id": 3635,
+    "relative_path": "agd_talk_group/3635_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Asvathama (NpcGroup 3636)",
+    "id": 3636,
+    "relative_path": "agd_talk_group/3636_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Reskaya (NpcGroup 3637)",
+    "id": 3637,
+    "relative_path": "agd_talk_group/3637_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Yashna (NpcGroup 3638)",
+    "id": 3638,
+    "relative_path": "agd_talk_group/3638_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Krasava (NpcGroup 3639)",
+    "id": 3639,
+    "relative_path": "agd_talk_group/3639_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Asmud (NpcGroup 3640)",
+    "id": 3640,
+    "relative_path": "agd_talk_group/3640_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Fastvica (NpcGroup 3641)",
+    "id": 3641,
+    "relative_path": "agd_talk_group/3641_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Yalvun (NpcGroup 3642)",
+    "id": 3642,
+    "relative_path": "agd_talk_group/3642_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Crnoje (NpcGroup 3643)",
+    "id": 3643,
+    "relative_path": "agd_talk_group/3643_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Frelaf (NpcGroup 3644)",
+    "id": 3644,
+    "relative_path": "agd_talk_group/3644_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Gunast (NpcGroup 3645)",
+    "id": 3645,
+    "relative_path": "agd_talk_group/3645_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Quetzalli (NpcGroup 3646)",
+    "id": 3646,
+    "relative_path": "agd_talk_group/3646_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kranov (NpcGroup 3647)",
+    "id": 3647,
+    "relative_path": "agd_talk_group/3647_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Vlasta (NpcGroup 3648)",
+    "id": 3648,
+    "relative_path": "agd_talk_group/3648_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Uleb (NpcGroup 3649)",
+    "id": 3649,
+    "relative_path": "agd_talk_group/3649_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Parnov (NpcGroup 3650)",
+    "id": 3650,
+    "relative_path": "agd_talk_group/3650_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Maryyushka (NpcGroup 3651)",
+    "id": 3651,
+    "relative_path": "agd_talk_group/3651_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Lovina (NpcGroup 3652)",
+    "id": 3652,
+    "relative_path": "agd_talk_group/3652_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Ortwin (NpcGroup 3653)",
+    "id": 3653,
+    "relative_path": "agd_talk_group/3653_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Prusten (NpcGroup 3654)",
+    "id": 3654,
+    "relative_path": "agd_talk_group/3654_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Ingigerda (NpcGroup 3655)",
+    "id": 3655,
+    "relative_path": "agd_talk_group/3655_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kosara (NpcGroup 3656)",
+    "id": 3656,
+    "relative_path": "agd_talk_group/3656_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Mestwin (NpcGroup 3657)",
+    "id": 3657,
+    "relative_path": "agd_talk_group/3657_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Ruald (NpcGroup 3658)",
+    "id": 3658,
+    "relative_path": "agd_talk_group/3658_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Shikhbern (NpcGroup 3659)",
+    "id": 3659,
+    "relative_path": "agd_talk_group/3659_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sarkin (NpcGroup 3660)",
+    "id": 3660,
+    "relative_path": "agd_talk_group/3660_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Subis (NpcGroup 3661)",
+    "id": 3661,
+    "relative_path": "agd_talk_group/3661_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Hallvard (NpcGroup 3662)",
+    "id": 3662,
+    "relative_path": "agd_talk_group/3662_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Hostivit (NpcGroup 3663)",
+    "id": 3663,
+    "relative_path": "agd_talk_group/3663_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Mrnjava (NpcGroup 3664)",
+    "id": 3664,
+    "relative_path": "agd_talk_group/3664_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Morova (NpcGroup 3665)",
+    "id": 3665,
+    "relative_path": "agd_talk_group/3665_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Inegeld (NpcGroup 3666)",
+    "id": 3666,
+    "relative_path": "agd_talk_group/3666_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Chodkowna (NpcGroup 3667)",
+    "id": 3667,
+    "relative_path": "agd_talk_group/3667_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Efand (NpcGroup 3668)",
+    "id": 3668,
+    "relative_path": "agd_talk_group/3668_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Dargor (NpcGroup 3669)",
+    "id": 3669,
+    "relative_path": "agd_talk_group/3669_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Bezprim (NpcGroup 3670)",
+    "id": 3670,
+    "relative_path": "agd_talk_group/3670_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kitto (NpcGroup 3671)",
+    "id": 3671,
+    "relative_path": "agd_talk_group/3671_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Muty (NpcGroup 3672)",
+    "id": 3672,
+    "relative_path": "agd_talk_group/3672_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Bratila (NpcGroup 3673)",
+    "id": 3673,
+    "relative_path": "agd_talk_group/3673_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Janoch (NpcGroup 3674)",
+    "id": 3674,
+    "relative_path": "agd_talk_group/3674_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kovarik (NpcGroup 3675)",
+    "id": 3675,
+    "relative_path": "agd_talk_group/3675_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Tornov (NpcGroup 3676)",
+    "id": 3676,
+    "relative_path": "agd_talk_group/3676_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kuznik (NpcGroup 3677)",
+    "id": 3677,
+    "relative_path": "agd_talk_group/3677_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Lestek (NpcGroup 3678)",
+    "id": 3678,
+    "relative_path": "agd_talk_group/3678_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Glovac (NpcGroup 3679)",
+    "id": 3679,
+    "relative_path": "agd_talk_group/3679_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Czader (NpcGroup 3680)",
+    "id": 3680,
+    "relative_path": "agd_talk_group/3680_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Boguchna (NpcGroup 3681)",
+    "id": 3681,
+    "relative_path": "agd_talk_group/3681_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Seydilitz (NpcGroup 3682)",
+    "id": 3682,
+    "relative_path": "agd_talk_group/3682_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kuzmich (NpcGroup 3683)",
+    "id": 3683,
+    "relative_path": "agd_talk_group/3683_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Tosya (NpcGroup 3684)",
+    "id": 3684,
+    "relative_path": "agd_talk_group/3684_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kostka (NpcGroup 3685)",
+    "id": 3685,
+    "relative_path": "agd_talk_group/3685_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Stefan (NpcGroup 3686)",
+    "id": 3686,
+    "relative_path": "agd_talk_group/3686_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Meto (NpcGroup 3687)",
+    "id": 3687,
+    "relative_path": "agd_talk_group/3687_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sibrid (NpcGroup 3688)",
+    "id": 3688,
+    "relative_path": "agd_talk_group/3688_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Theophile (NpcGroup 3689)",
+    "id": 3689,
+    "relative_path": "agd_talk_group/3689_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Merzova (NpcGroup 3690)",
+    "id": 3690,
+    "relative_path": "agd_talk_group/3690_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Lishkova (NpcGroup 3691)",
+    "id": 3691,
+    "relative_path": "agd_talk_group/3691_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sykora (NpcGroup 3692)",
+    "id": 3692,
+    "relative_path": "agd_talk_group/3692_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Rogvold (NpcGroup 3693)",
+    "id": 3693,
+    "relative_path": "agd_talk_group/3693_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Libussa (NpcGroup 3694)",
+    "id": 3694,
+    "relative_path": "agd_talk_group/3694_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Zimangova (NpcGroup 3695)",
+    "id": 3695,
+    "relative_path": "agd_talk_group/3695_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Ansgar (NpcGroup 3696)",
+    "id": 3696,
+    "relative_path": "agd_talk_group/3696_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Cailü (NpcGroup 3697)",
+    "id": 3697,
+    "relative_path": "agd_talk_group/3697_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Schmidtin (NpcGroup 3698)",
+    "id": 3698,
+    "relative_path": "agd_talk_group/3698_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Felik (NpcGroup 3699)",
+    "id": 3699,
+    "relative_path": "agd_talk_group/3699_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Rodaya (NpcGroup 3700)",
+    "id": 3700,
+    "relative_path": "agd_talk_group/3700_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Totol (NpcGroup 3701)",
+    "id": 3701,
+    "relative_path": "agd_talk_group/3701_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "\"White Snow\" (NpcGroup 3702)",
+    "id": 3702,
+    "relative_path": "agd_talk_group/3702_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kostka (NpcGroup 3703)",
+    "id": 3703,
+    "relative_path": "agd_talk_group/3703_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Zimangova (NpcGroup 3704)",
+    "id": 3704,
+    "relative_path": "agd_talk_group/3704_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Plevnitsa (NpcGroup 3705)",
+    "id": 3705,
+    "relative_path": "agd_talk_group/3705_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Lyusik (NpcGroup 3706)",
+    "id": 3706,
+    "relative_path": "agd_talk_group/3706_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Leucade (NpcGroup 3707)",
+    "id": 3707,
+    "relative_path": "agd_talk_group/3707_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Usa (NpcGroup 3708)",
+    "id": 3708,
+    "relative_path": "agd_talk_group/3708_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Vaidiko (NpcGroup 3709)",
+    "id": 3709,
+    "relative_path": "agd_talk_group/3709_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Cailü (NpcGroup 3710)",
+    "id": 3710,
+    "relative_path": "agd_talk_group/3710_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Rodaya (NpcGroup 3711)",
+    "id": 3711,
+    "relative_path": "agd_talk_group/3711_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Plevnitsa (NpcGroup 3712)",
+    "id": 3712,
+    "relative_path": "agd_talk_group/3712_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Lyusik (NpcGroup 3713)",
+    "id": 3713,
+    "relative_path": "agd_talk_group/3713_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Ryabna (NpcGroup 3715)",
+    "id": 3715,
+    "relative_path": "agd_talk_group/3715_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Brazov (NpcGroup 3716)",
+    "id": 3716,
+    "relative_path": "agd_talk_group/3716_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Karkin (NpcGroup 3717)",
+    "id": 3717,
+    "relative_path": "agd_talk_group/3717_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Feshna (NpcGroup 3718)",
+    "id": 3718,
+    "relative_path": "agd_talk_group/3718_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Charnaya (NpcGroup 3719)",
+    "id": 3719,
+    "relative_path": "agd_talk_group/3719_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Granov (NpcGroup 3720)",
+    "id": 3720,
+    "relative_path": "agd_talk_group/3720_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Vojvoda (NpcGroup 3721)",
+    "id": 3721,
+    "relative_path": "agd_talk_group/3721_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Nawoja (NpcGroup 3722)",
+    "id": 3722,
+    "relative_path": "agd_talk_group/3722_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Obrenov (NpcGroup 3723)",
+    "id": 3723,
+    "relative_path": "agd_talk_group/3723_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Hrebeljan (NpcGroup 3724)",
+    "id": 3724,
+    "relative_path": "agd_talk_group/3724_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sekul (NpcGroup 3725)",
+    "id": 3725,
+    "relative_path": "agd_talk_group/3725_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Batric (NpcGroup 3726)",
+    "id": 3726,
+    "relative_path": "agd_talk_group/3726_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Zbysek (NpcGroup 3727)",
+    "id": 3727,
+    "relative_path": "agd_talk_group/3727_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Mitya (NpcGroup 3728)",
+    "id": 3728,
+    "relative_path": "agd_talk_group/3728_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Danica (NpcGroup 3729)",
+    "id": 3729,
+    "relative_path": "agd_talk_group/3729_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Greater Sword Spirit (NpcGroup 3730)",
     "id": 3730,
     "relative_path": "agd_talk_group/3730_NpcGroup.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Danica (NpcGroup 3731)",
+    "id": 3731,
+    "relative_path": "agd_talk_group/3731_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Mitya (NpcGroup 3732)",
+    "id": 3732,
+    "relative_path": "agd_talk_group/3732_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Valeriy (NpcGroup 3733)",
+    "id": 3733,
+    "relative_path": "agd_talk_group/3733_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Vodyanitsa (NpcGroup 3734)",
+    "id": 3734,
+    "relative_path": "agd_talk_group/3734_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Vesna (NpcGroup 3735)",
+    "id": 3735,
+    "relative_path": "agd_talk_group/3735_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Odette (NpcGroup 3736)",
+    "id": 3736,
+    "relative_path": "agd_talk_group/3736_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Bogolyubov (NpcGroup 3783)",
+    "id": 3783,
+    "relative_path": "agd_talk_group/3783_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Gelvora (NpcGroup 3784)",
+    "id": 3784,
+    "relative_path": "agd_talk_group/3784_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Notes Left Behind at the Camp (NpcGroup 3816)",
+    "id": 3816,
+    "relative_path": "agd_talk_group/3816_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Examine the remains (NpcGroup 3817)",
+    "id": 3817,
+    "relative_path": "agd_talk_group/3817_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Temporary Notice Board (NpcGroup 3818)",
+    "id": 3818,
+    "relative_path": "agd_talk_group/3818_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -55325,7 +57181,7 @@
     "id": 7413,
     "relative_path": "agd_talk_group/7413_NpcGroup.txt",
     "min_version": "7.0",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -55349,7 +57205,7 @@
     "id": 7416,
     "relative_path": "agd_talk_group/7416_NpcGroup.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -57161,6 +59017,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Statue of The Seven (NpcGroup 7680)",
+    "id": 7680,
+    "relative_path": "agd_talk_group/7680_NpcGroup.txt",
+    "min_version": "1.4",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Statue of The Seven (NpcGroup 7681)",
+    "id": 7681,
+    "relative_path": "agd_talk_group/7681_NpcGroup.txt",
+    "min_version": "1.4",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Tosalis (NpcGroup 7682)",
     "id": 7682,
     "relative_path": "agd_talk_group/7682_NpcGroup.txt",
@@ -57493,7 +59365,7 @@
     "id": 7808,
     "relative_path": "agd_talk_group/7808_NpcGroup.txt",
     "min_version": "7.1",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -57894,6 +59766,62 @@
     "relative_path": "agd_talk_group/7891_NpcGroup.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sezhna (NpcGroup 7892)",
+    "id": 7892,
+    "relative_path": "agd_talk_group/7892_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Toivo (NpcGroup 7893)",
+    "id": 7893,
+    "relative_path": "agd_talk_group/7893_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Radim (NpcGroup 7894)",
+    "id": 7894,
+    "relative_path": "agd_talk_group/7894_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Bojna (NpcGroup 7895)",
+    "id": 7895,
+    "relative_path": "agd_talk_group/7895_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kottrov (NpcGroup 7896)",
+    "id": 7896,
+    "relative_path": "agd_talk_group/7896_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Throndov (NpcGroup 7897)",
+    "id": 7897,
+    "relative_path": "agd_talk_group/7897_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Kolov (NpcGroup 7898)",
+    "id": 7898,
+    "relative_path": "agd_talk_group/7898_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -58961,6 +60889,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Valeriy - Serenitea Pot (NpcGroup 9138)",
+    "id": 9138,
+    "relative_path": "agd_talk_group/9138_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Mitya - Serenitea Pot (NpcGroup 9139)",
+    "id": 9139,
+    "relative_path": "agd_talk_group/9139_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Ajaw (NpcGroup 9299)",
     "id": 9299,
     "relative_path": "agd_talk_group/9299_NpcGroup.txt",
@@ -59929,6 +61873,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Mitya - Imaginarium Theater (NpcGroup 9420)",
+    "id": 9420,
+    "relative_path": "agd_talk_group/9420_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Valeriy - Imaginarium Theater (NpcGroup 9421)",
+    "id": 9421,
+    "relative_path": "agd_talk_group/9421_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Wolfy (NpcGroup 9500)",
     "id": 9500,
     "relative_path": "agd_talk_group/9500_NpcGroup.txt",
@@ -60798,6 +62758,14 @@
     "relative_path": "agd_talk_group/9611_NpcGroup.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Varka - Genius Invokation TCG (NpcGroup 9612)",
+    "id": 9612,
+    "relative_path": "agd_talk_group/9612_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -63501,7 +65469,15 @@
     "id": 8,
     "relative_path": "agd_blossom/8_Rich_Ore_Reserve_-_Snezhnaya.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_activity",
+    "title": "Stress Block Smashing Project",
+    "id": 5352,
+    "relative_path": "agd_activity/5352_Stress_Block_Smashing_Project.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_book",
@@ -64014,6 +65990,14 @@
     "relative_path": "agd_book/1076_General_History_of_Snezhnaya.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_book",
+    "title": "General History of Snezhnaya Supplement",
+    "id": 1077,
+    "relative_path": "agd_book/1077_General_History_of_Snezhnaya_Supplement.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_book",
@@ -65966,6 +67950,182 @@
     "relative_path": "agd_book/201308_Okurov_Town_Sewer_System_Design_Plan.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_book",
+    "title": "Investigator's Note (II)",
+    "id": 201309,
+    "relative_path": "agd_book/201309_Investigators_Note_II.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Messy Note",
+    "id": 201310,
+    "relative_path": "agd_book/201310_Messy_Note.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Letter Copy",
+    "id": 201318,
+    "relative_path": "agd_book/201318_Letter_Copy.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Suspicious Advertisement",
+    "id": 201319,
+    "relative_path": "agd_book/201319_Suspicious_Advertisement.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Between the Newspaper Pages",
+    "id": 201320,
+    "relative_path": "agd_book/201320_Between_the_Newspaper_Pages.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "An Ancient Survivor's Journal",
+    "id": 201321,
+    "relative_path": "agd_book/201321_An_Ancient_Survivors_Journal.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Investigator's Note (I)",
+    "id": 201322,
+    "relative_path": "agd_book/201322_Investigators_Note_I.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Among the Winged Peaks",
+    "id": 201323,
+    "relative_path": "agd_book/201323_Among_the_Winged_Peaks.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Days of Research at the Hvergelmir",
+    "id": 201324,
+    "relative_path": "agd_book/201324_Days_of_Research_at_the_Hvergelmir.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Long-Forgotten Letter (I)",
+    "id": 201325,
+    "relative_path": "agd_book/201325_Long-Forgotten_Letter_I.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Long-Forgotten Letter (II)",
+    "id": 201326,
+    "relative_path": "agd_book/201326_Long-Forgotten_Letter_II.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Scattered Edicts",
+    "id": 201327,
+    "relative_path": "agd_book/201327_Scattered_Edicts.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Scattered Letters",
+    "id": 201328,
+    "relative_path": "agd_book/201328_Scattered_Letters.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Bloodstained Letter",
+    "id": 201329,
+    "relative_path": "agd_book/201329_Bloodstained_Letter.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Belyi and Chernyi",
+    "id": 201333,
+    "relative_path": "agd_book/201333_Belyi_and_Chernyi.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Heart of the Abyssal Beast",
+    "id": 201334,
+    "relative_path": "agd_book/201334_Heart_of_the_Abyssal_Beast.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Snezhnaya Vestnik",
+    "id": 201335,
+    "relative_path": "agd_book/201335_Snezhnaya_Vestnik.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Snezhnaya Vestnik",
+    "id": 201336,
+    "relative_path": "agd_book/201336_Snezhnaya_Vestnik.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Case Record (I)",
+    "id": 201337,
+    "relative_path": "agd_book/201337_Case_Record_I.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Case Record (II)",
+    "id": 201338,
+    "relative_path": "agd_book/201338_Case_Record_II.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Case Record (III)",
+    "id": 201339,
+    "relative_path": "agd_book/201339_Case_Record_III.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "Case Record (IV)",
+    "id": 201340,
+    "relative_path": "agd_book/201340_Case_Record_IV.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_book",
@@ -72774,6 +74934,14 @@
     "relative_path": "agd_weapon/14524_Hymn_of_the_Maelstrom.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_weapon",
+    "title": "Starsealed Edict",
+    "id": 14525,
+    "relative_path": "agd_weapon/14525_Starsealed_Edict.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_weapon",

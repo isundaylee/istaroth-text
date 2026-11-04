@@ -533,7 +533,7 @@
     "id": 153036648332328,
     "relative_path": "agd_creature/153036648332328_CODEX_SUBTYPE_ANIMAL.txt",
     "min_version": "1.4",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_creature",
@@ -557,7 +557,7 @@
     "id": 20075174380011,
     "relative_path": "agd_creature/20075174380011_CODEX_SUBTYPE_BEAST.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_creature",
@@ -581,7 +581,7 @@
     "id": 176378100210842,
     "relative_path": "agd_creature/176378100210842_CODEX_SUBTYPE_ELEMENTAL.txt",
     "min_version": "1.4",
-    "max_version": "6.3"
+    "max_version": "7.2"
   },
   {
     "category": "agd_creature",
@@ -2494,6 +2494,78 @@
     "relative_path": "agd_quest/7020_于饯别之时散落的黑羽.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_quest",
+    "title": "僭越者的试炼",
+    "id": 7023,
+    "relative_path": "agd_quest/7023_僭越者的试炼.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "雷和永恒",
+    "id": 7025,
+    "relative_path": "agd_quest/7025_雷和永恒.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "草和智慧",
+    "id": 7026,
+    "relative_path": "agd_quest/7026_草和智慧.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "火和战争",
+    "id": 7027,
+    "relative_path": "agd_quest/7027_火和战争.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "叩响终幕之门",
+    "id": 7028,
+    "relative_path": "agd_quest/7028_叩响终幕之门.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "风和自由",
+    "id": 7029,
+    "relative_path": "agd_quest/7029_风和自由.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "如同消融的积雪",
+    "id": 7030,
+    "relative_path": "agd_quest/7030_如同消融的积雪.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "迈向未来的一步",
+    "id": 7031,
+    "relative_path": "agd_quest/7031_迈向未来的一步.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Missing title (0)",
+    "id": 7038,
+    "relative_path": "agd_quest/7038_Missing_title_0.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -10169,6 +10241,14 @@
   },
   {
     "category": "agd_quest",
+    "title": "朔风扬旌",
+    "id": 70098,
+    "relative_path": "agd_quest/70098_朔风扬旌.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "风停了",
     "id": 70099,
     "relative_path": "agd_quest/70099_风停了.txt",
@@ -10246,6 +10326,70 @@
     "relative_path": "agd_quest/70123_雪山迷踪.txt",
     "min_version": "1.4",
     "max_version": "1.4"
+  },
+  {
+    "category": "agd_quest",
+    "title": "安如磐石",
+    "id": 70131,
+    "relative_path": "agd_quest/70131_安如磐石.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "敬向明日",
+    "id": 70132,
+    "relative_path": "agd_quest/70132_敬向明日.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "雷祓百怨",
+    "id": 70133,
+    "relative_path": "agd_quest/70133_雷祓百怨.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "聚木成林",
+    "id": 70134,
+    "relative_path": "agd_quest/70134_聚木成林.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "百舸为垒",
+    "id": 70135,
+    "relative_path": "agd_quest/70135_百舸为垒.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "余烬不熄",
+    "id": 70136,
+    "relative_path": "agd_quest/70136_余烬不熄.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "向火而生",
+    "id": 70137,
+    "relative_path": "agd_quest/70137_向火而生.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "霜路同行",
+    "id": 70138,
+    "relative_path": "agd_quest/70138_霜路同行.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -17977,6 +18121,14 @@
   },
   {
     "category": "agd_quest",
+    "title": "解压游艺玩耍中",
+    "id": 75676,
+    "relative_path": "agd_quest/75676_解压游艺玩耍中.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "要事优先",
     "id": 76000,
     "relative_path": "agd_quest/76000_要事优先.txt",
@@ -19449,6 +19601,22 @@
   },
   {
     "category": "agd_quest",
+    "title": "尘中的眠者该醒来歌唱",
+    "id": 77113,
+    "relative_path": "agd_quest/77113_尘中的眠者该醒来歌唱.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "憎恨与憎恨者的宝座",
+    "id": 77114,
+    "relative_path": "agd_quest/77114_憎恨与憎恨者的宝座.txt",
+    "min_version": "7.0",
+    "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
     "title": "无园丁的幼苗",
     "id": 77115,
     "relative_path": "agd_quest/77115_无园丁的幼苗.txt",
@@ -19462,6 +19630,14 @@
     "relative_path": "agd_quest/77116_自昨天移植至明天.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "向肖像借一枚金币",
+    "id": 77118,
+    "relative_path": "agd_quest/77118_向肖像借一枚金币.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19513,11 +19689,51 @@
   },
   {
     "category": "agd_quest",
+    "title": "向晶矿之城而去",
+    "id": 77134,
+    "relative_path": "agd_quest/77134_向晶矿之城而去.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "遗鳞与灾厄之晶的空城",
+    "id": 77135,
+    "relative_path": "agd_quest/77135_遗鳞与灾厄之晶的空城.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "不可使一切江河干涸",
+    "id": 77136,
+    "relative_path": "agd_quest/77136_不可使一切江河干涸.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "如汐歌幽诉之地",
     "id": 77137,
     "relative_path": "agd_quest/77137_如汐歌幽诉之地.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "曾抵挡黑流的城垣",
+    "id": 77140,
+    "relative_path": "agd_quest/77140_曾抵挡黑流的城垣.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "曾观望疆场的高塔",
+    "id": 77141,
+    "relative_path": "agd_quest/77141_曾观望疆场的高塔.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19545,11 +19761,35 @@
   },
   {
     "category": "agd_quest",
+    "title": "穿越星贯之谷",
+    "id": 77145,
+    "relative_path": "agd_quest/77145_穿越星贯之谷.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "往日亦是风雪之日",
+    "id": 77146,
+    "relative_path": "agd_quest/77146_往日亦是风雪之日.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "林场雪原",
     "id": 77148,
     "relative_path": "agd_quest/77148_林场雪原.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "自阴影中脱身",
+    "id": 77155,
+    "relative_path": "agd_quest/77155_自阴影中脱身.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19569,6 +19809,46 @@
   },
   {
     "category": "agd_quest",
+    "title": "接续断绝的生路",
+    "id": 77176,
+    "relative_path": "agd_quest/77176_接续断绝的生路.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "跨越崩岩的通途",
+    "id": 77177,
+    "relative_path": "agd_quest/77177_跨越崩岩的通途.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "为时尚早的埋葬",
+    "id": 77178,
+    "relative_path": "agd_quest/77178_为时尚早的埋葬.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "洞底亦有亮时",
+    "id": 77179,
+    "relative_path": "agd_quest/77179_洞底亦有亮时.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "累卵的高处",
+    "id": 77180,
+    "relative_path": "agd_quest/77180_累卵的高处.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "像一个雪球一样",
     "id": 77185,
     "relative_path": "agd_quest/77185_像一个雪球一样.txt",
@@ -19582,6 +19862,22 @@
     "relative_path": "agd_quest/77187_如汐歌环萦之地.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "「传递」映影",
+    "id": 77188,
+    "relative_path": "agd_quest/77188_传递映影.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "沉入塔中的阴影",
+    "id": 77192,
+    "relative_path": "agd_quest/77192_沉入塔中的阴影.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19609,6 +19905,14 @@
   },
   {
     "category": "agd_quest",
+    "title": "沉入谷底的阴影",
+    "id": 77205,
+    "relative_path": "agd_quest/77205_沉入谷底的阴影.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "时常于水波之下",
     "id": 77209,
     "relative_path": "agd_quest/77209_时常于水波之下.txt",
@@ -19630,6 +19934,30 @@
     "relative_path": "agd_quest/77211_在回环的宁静中.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "笼兽困斗",
+    "id": 77226,
+    "relative_path": "agd_quest/77226_笼兽困斗.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "酒瓶里的乌云",
+    "id": 77227,
+    "relative_path": "agd_quest/77227_酒瓶里的乌云.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "灯光奇异",
+    "id": 77229,
+    "relative_path": "agd_quest/77229_灯光奇异.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19662,6 +19990,78 @@
     "relative_path": "agd_quest/77237_白与黑的变奏舞日程.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_quest",
+    "title": "覆于尘与雪",
+    "id": 77241,
+    "relative_path": "agd_quest/77241_覆于尘与雪.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "古老妖精之城",
+    "id": 77248,
+    "relative_path": "agd_quest/77248_古老妖精之城.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "晶灾的余波",
+    "id": 77250,
+    "relative_path": "agd_quest/77250_晶灾的余波.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "归于晨与灯",
+    "id": 77251,
+    "relative_path": "agd_quest/77251_归于晨与灯.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Missing title (0)",
+    "id": 77258,
+    "relative_path": "agd_quest/77258_Missing_title_0.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "胜者为王",
+    "id": 77278,
+    "relative_path": "agd_quest/77278_胜者为王.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "手中雀胜天上鹤",
+    "id": 77304,
+    "relative_path": "agd_quest/77304_手中雀胜天上鹤.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "为了更甜美的未来",
+    "id": 77307,
+    "relative_path": "agd_quest/77307_为了更甜美的未来.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "送面包的好心人",
+    "id": 77321,
+    "relative_path": "agd_quest/77321_送面包的好心人.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -19905,11 +20305,91 @@
   },
   {
     "category": "agd_quest",
+    "title": "绿洲旁的美丽假日",
+    "id": 77677,
+    "relative_path": "agd_quest/77677_绿洲旁的美丽假日.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "假日的余韵",
+    "id": 77678,
+    "relative_path": "agd_quest/77678_假日的余韵.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "土豆，热汤，雪原…",
+    "id": 77681,
+    "relative_path": "agd_quest/77681_土豆热汤雪原.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "直面凛冬的军阵",
+    "id": 77682,
+    "relative_path": "agd_quest/77682_直面凛冬的军阵.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "军械与印章",
+    "id": 77683,
+    "relative_path": "agd_quest/77683_军械与印章.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "财务方案",
+    "id": 77684,
+    "relative_path": "agd_quest/77684_财务方案.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "站台上的百态人生",
+    "id": 77685,
+    "relative_path": "agd_quest/77685_站台上的百态人生.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "女皇的棋局·其二",
+    "id": 77686,
+    "relative_path": "agd_quest/77686_女皇的棋局其二.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
     "title": "无忧无虑大雪仗",
     "id": 77688,
     "relative_path": "agd_quest/77688_无忧无虑大雪仗.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_quest",
+    "title": "一种能被记住的商品",
+    "id": 77697,
+    "relative_path": "agd_quest/77697_一种能被记住的商品.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "「定格」力量",
+    "id": 77699,
+    "relative_path": "agd_quest/77699_定格力量.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_quest",
@@ -21206,6 +21686,22 @@
     "relative_path": "agd_character_story/10000133_桑多涅.txt",
     "min_version": "6.7",
     "max_version": "6.7"
+  },
+  {
+    "category": "agd_character_story",
+    "title": "米提亚",
+    "id": 10000136,
+    "relative_path": "agd_character_story/10000136_米提亚.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_character_story",
+    "title": "瓦列里",
+    "id": 10000137,
+    "relative_path": "agd_character_story/10000137_瓦列里.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_character_story",
@@ -23633,6 +24129,38 @@
   },
   {
     "category": "agd_subtitle",
+    "title": "僭越者的试炼 (Cs_ZD_AQ702318_SN)",
+    "id": 213660690435269,
+    "relative_path": "agd_subtitle/213660690435269_Cs_ZD_AQ702318_SN_CHS.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "雷和永恒 (Cs_ZD_AQ702514_SR)",
+    "id": 201834289685254,
+    "relative_path": "agd_subtitle/201834289685254_Cs_ZD_AQ702514_SR_CHS.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "迈向未来的一步 (Cs_ZD_AQ703109_ZS_Boy)",
+    "id": 25363495575662,
+    "relative_path": "agd_subtitle/25363495575662_Cs_ZD_AQ703109_ZS_Boy_CHS.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "迈向未来的一步 (Cs_ZD_AQ703109_ZS_Girl)",
+    "id": 122388386470361,
+    "relative_path": "agd_subtitle/122388386470361_Cs_ZD_AQ703109_ZS_Girl_CHS.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_subtitle",
     "title": "MDAQ001_OPNew_Part1",
     "id": 255032594705016,
     "relative_path": "agd_subtitle/255032594705016_MDAQ001_OPNew_Part1_CHS.txt",
@@ -23749,7 +24277,7 @@
     "id": 190325247802077,
     "relative_path": "agd_material_type/190325247802077_MATERIAL_AVATAR.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23757,7 +24285,7 @@
     "id": 137297451086922,
     "relative_path": "agd_material_type/137297451086922_MATERIAL_AVATAR_MATERIAL.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23765,7 +24293,7 @@
     "id": 259653658487469,
     "relative_path": "agd_material_type/259653658487469_MATERIAL_AVATAR_TALENT_MATERIAL.txt",
     "min_version": "6.0",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23773,7 +24301,7 @@
     "id": 95846659994668,
     "relative_path": "agd_material_type/95846659994668_MATERIAL_AVATAR_TRACE.txt",
     "min_version": "4.8",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23789,7 +24317,7 @@
     "id": 76357981033371,
     "relative_path": "agd_material_type/76357981033371_MATERIAL_BGM.txt",
     "min_version": "2.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23809,6 +24337,14 @@
   },
   {
     "category": "agd_material_type",
+    "title": "Change Ornament",
+    "id": 254506843260946,
+    "relative_path": "agd_material_type/254506843260946_MATERIAL_CHANGE_ORNAMENT.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_material_type",
     "title": "Channeller Slab Buff",
     "id": 140638337154095,
     "relative_path": "agd_material_type/140638337154095_MATERIAL_CHANNELLER_SLAB_BUFF.txt",
@@ -23821,7 +24357,7 @@
     "id": 187060639121257,
     "relative_path": "agd_material_type/187060639121257_MATERIAL_CHEST.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23853,7 +24389,7 @@
     "id": 50652477195009,
     "relative_path": "agd_material_type/50652477195009_MATERIAL_CONSUME.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23901,7 +24437,7 @@
     "id": 34779264747244,
     "relative_path": "agd_material_type/34779264747244_MATERIAL_EXCHANGE.txt",
     "min_version": "1.4",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23965,7 +24501,7 @@
     "id": 73639432960531,
     "relative_path": "agd_material_type/73639432960531_MATERIAL_FOOD.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23973,7 +24509,7 @@
     "id": 209254765256800,
     "relative_path": "agd_material_type/209254765256800_MATERIAL_FURNITURE_FORMULA.txt",
     "min_version": "1.5",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -23989,7 +24525,7 @@
     "id": 29029886051170,
     "relative_path": "agd_material_type/29029886051170_MATERIAL_GCG_CARD.txt",
     "min_version": "3.3",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24005,7 +24541,7 @@
     "id": 99564974873906,
     "relative_path": "agd_material_type/99564974873906_MATERIAL_GCG_CARD_FACE.txt",
     "min_version": "3.3",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24053,7 +24589,7 @@
     "id": 11779334926657,
     "relative_path": "agd_material_type/11779334926657_MATERIAL_HOME_SEED.txt",
     "min_version": "2.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24109,7 +24645,7 @@
     "id": 143351245270949,
     "relative_path": "agd_material_type/143351245270949_MATERIAL_NAMECARD.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24157,7 +24693,7 @@
     "id": 32423615382224,
     "relative_path": "agd_material_type/32423615382224_MATERIAL_NONE.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24165,7 +24701,7 @@
     "id": 104328083823023,
     "relative_path": "agd_material_type/104328083823023_MATERIAL_NOTICE_ADD_HP.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24181,7 +24717,7 @@
     "id": 29118065750773,
     "relative_path": "agd_material_type/29118065750773_MATERIAL_PHOTOGRAPH_POSE.txt",
     "min_version": "5.2",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24229,7 +24765,7 @@
     "id": 266582649220109,
     "relative_path": "agd_material_type/266582649220109_MATERIAL_QUEST.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24325,7 +24861,7 @@
     "id": 28653025258412,
     "relative_path": "agd_material_type/28653025258412_MATERIAL_TALENT.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24333,7 +24869,7 @@
     "id": 180062287248716,
     "relative_path": "agd_material_type/180062287248716_MATERIAL_TPS_ACCESSORY.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24341,7 +24877,7 @@
     "id": 18641628655805,
     "relative_path": "agd_material_type/18641628655805_MATERIAL_TPS_CLOAK_UPGRADE.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24381,7 +24917,7 @@
     "id": 12519571925331,
     "relative_path": "agd_material_type/12519571925331_MATERIAL_WIDGET.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24390,6 +24926,14 @@
     "relative_path": "agd_material_type/94410589173661_MATERIAL_WOOD.txt",
     "min_version": "1.5",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_material_type",
+    "title": "Worker Notebook",
+    "id": 192486164508250,
+    "relative_path": "agd_material_type/192486164508250_MATERIAL_WORKER_NOTEBOOK.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_material_type",
@@ -24405,7 +24949,7 @@
     "id": 0,
     "relative_path": "agd_achievement/0_天地万象.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_achievement",
@@ -24977,11 +25521,27 @@
   },
   {
     "category": "agd_achievement",
-    "title": "浮涌的阴影之地",
+    "title": "至冬·冰与苍星的圣都·其之二",
+    "id": 73,
+    "relative_path": "agd_achievement/73_至冬冰与苍星的圣都其之二.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_achievement",
+    "title": "浮涌的阴影之地·其之一",
     "id": 70,
-    "relative_path": "agd_achievement/70_浮涌的阴影之地.txt",
+    "relative_path": "agd_achievement/70_浮涌的阴影之地其之一.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_achievement",
+    "title": "浮涌的阴影之地·其之二",
+    "id": 74,
+    "relative_path": "agd_achievement/74_浮涌的阴影之地其之二.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_voiceline",
@@ -25926,6 +26486,22 @@
     "relative_path": "agd_voiceline/10000133_桑多涅.txt",
     "min_version": "6.7",
     "max_version": "6.7"
+  },
+  {
+    "category": "agd_voiceline",
+    "title": "米提亚",
+    "id": 10000136,
+    "relative_path": "agd_voiceline/10000136_米提亚.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_voiceline",
+    "title": "瓦列里",
+    "id": 10000137,
+    "relative_path": "agd_voiceline/10000137_瓦列里.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_voiceline",
@@ -27673,11 +28249,27 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "留言 / 另一人的留言 / 第三人的留言 / ... (GadgetGroup 152002_133721152)",
+    "id": 152002133721152,
+    "relative_path": "agd_talk_group/152002_133721152_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "回声海螺 (GadgetGroup 153001_144001153)",
     "id": 153001144001153,
     "relative_path": "agd_talk_group/153001_144001153_GadgetGroup.txt",
     "min_version": "1.6",
     "max_version": "1.6"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "GadgetGroup - 153002_133721153",
+    "id": 153002133721153,
+    "relative_path": "agd_talk_group/153002_133721153_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -30969,6 +31561,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "GadgetGroup - 71700916_201164004",
+    "id": 71700916201164004,
+    "relative_path": "agd_talk_group/71700916_201164004_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "GadgetGroup - 71700917_201164004",
+    "id": 71700917201164004,
+    "relative_path": "agd_talk_group/71700917_201164004_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "残缺的石板 (GadgetGroup 720001_133307720)",
     "id": 720001133307720,
     "relative_path": "agd_talk_group/720001_133307720_GadgetGroup.txt",
@@ -31014,6 +31622,14 @@
     "relative_path": "agd_talk_group/74001_199001074_GadgetGroup.txt",
     "min_version": "2.8",
     "max_version": "2.8"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "留言 / 运输局公告 / 重要通知 / ... (GadgetGroup 74002_133719074)",
+    "id": 74002133719074,
+    "relative_path": "agd_talk_group/74002_133719074_GadgetGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -34766,6 +35382,14 @@
     "relative_path": "agd_talk_group/17371_NpcGroup.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "恰尔娜娅 (NpcGroup 17382)",
+    "id": 17382,
+    "relative_path": "agd_talk_group/17382_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -44265,6 +44889,14 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "叶斯菲莉 (NpcGroup 31172)",
+    "id": 31172,
+    "relative_path": "agd_talk_group/31172_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "宫崎三朗 (NpcGroup 3118)",
     "id": 3118,
     "relative_path": "agd_talk_group/3118_NpcGroup.txt",
@@ -44673,11 +45305,59 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "查看僭续试炼 (NpcGroup 31718)",
+    "id": 31718,
+    "relative_path": "agd_talk_group/31718_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "查看僭续试炼 (NpcGroup 31719)",
+    "id": 31719,
+    "relative_path": "agd_talk_group/31719_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "村上 (NpcGroup 3172)",
     "id": 3172,
     "relative_path": "agd_talk_group/3172_NpcGroup.txt",
     "min_version": "2.0",
     "max_version": "2.0"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "查看僭续试炼 (NpcGroup 31720)",
+    "id": 31720,
+    "relative_path": "agd_talk_group/31720_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "查看僭续试炼 (NpcGroup 31721)",
+    "id": 31721,
+    "relative_path": "agd_talk_group/31721_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "查看僭续试炼 (NpcGroup 31722)",
+    "id": 31722,
+    "relative_path": "agd_talk_group/31722_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "查看僭续试炼 (NpcGroup 31723)",
+    "id": 31723,
+    "relative_path": "agd_talk_group/31723_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -44921,6 +45601,70 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "弗兹列夫 (NpcGroup 3400)",
+    "id": 3400,
+    "relative_path": "agd_talk_group/3400_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "赫尔米 (NpcGroup 3401)",
+    "id": 3401,
+    "relative_path": "agd_talk_group/3401_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "加洛夫 (NpcGroup 3402)",
+    "id": 3402,
+    "relative_path": "agd_talk_group/3402_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "雅特维亚格 (NpcGroup 3403)",
+    "id": 3403,
+    "relative_path": "agd_talk_group/3403_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "赫洁沃卡 (NpcGroup 3404)",
+    "id": 3404,
+    "relative_path": "agd_talk_group/3404_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "乌尔金 (NpcGroup 3405)",
+    "id": 3405,
+    "relative_path": "agd_talk_group/3405_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "布林乔夫 (NpcGroup 3406)",
+    "id": 3406,
+    "relative_path": "agd_talk_group/3406_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "埃森叶娃 (NpcGroup 3408)",
+    "id": 3408,
+    "relative_path": "agd_talk_group/3408_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "奥克萨娜 (NpcGroup 3409)",
     "id": 3409,
     "relative_path": "agd_talk_group/3409_NpcGroup.txt",
@@ -45029,7 +45773,7 @@
     "id": 3518,
     "relative_path": "agd_talk_group/3518_NpcGroup.txt",
     "min_version": "7.1",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -45189,7 +45933,7 @@
     "id": 3577,
     "relative_path": "agd_talk_group/3577_NpcGroup.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -45265,11 +46009,1123 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "祖罗夫 (NpcGroup 3600)",
+    "id": 3600,
+    "relative_path": "agd_talk_group/3600_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "费萨尔 (NpcGroup 3601)",
+    "id": 3601,
+    "relative_path": "agd_talk_group/3601_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "塔尔金 (NpcGroup 3602)",
+    "id": 3602,
+    "relative_path": "agd_talk_group/3602_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "扎尔诺夫 (NpcGroup 3603)",
+    "id": 3603,
+    "relative_path": "agd_talk_group/3603_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "梅尔金 (NpcGroup 3604)",
+    "id": 3604,
+    "relative_path": "agd_talk_group/3604_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "兹拉金 (NpcGroup 3605)",
+    "id": 3605,
+    "relative_path": "agd_talk_group/3605_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "帕南比 (NpcGroup 3606)",
+    "id": 3606,
+    "relative_path": "agd_talk_group/3606_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "金翠 (NpcGroup 3607)",
+    "id": 3607,
+    "relative_path": "agd_talk_group/3607_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "斯温图尔 (NpcGroup 3609)",
+    "id": 3609,
+    "relative_path": "agd_talk_group/3609_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "达罗夫 (NpcGroup 3610)",
+    "id": 3610,
+    "relative_path": "agd_talk_group/3610_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "斯卢德 (NpcGroup 3611)",
+    "id": 3611,
+    "relative_path": "agd_talk_group/3611_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "维尔穆德 (NpcGroup 3612)",
+    "id": 3612,
+    "relative_path": "agd_talk_group/3612_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "古提 (NpcGroup 3613)",
+    "id": 3613,
+    "relative_path": "agd_talk_group/3613_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "文德 (NpcGroup 3614)",
+    "id": 3614,
+    "relative_path": "agd_talk_group/3614_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "纳克兰 (NpcGroup 3615)",
+    "id": 3615,
+    "relative_path": "agd_talk_group/3615_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "佩希塔 (NpcGroup 3616)",
+    "id": 3616,
+    "relative_path": "agd_talk_group/3616_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "勒蜜 (NpcGroup 3617)",
+    "id": 3617,
+    "relative_path": "agd_talk_group/3617_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "瓦勒丝卡 (NpcGroup 3618)",
+    "id": 3618,
+    "relative_path": "agd_talk_group/3618_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "格尔蒂莎 (NpcGroup 3619)",
+    "id": 3619,
+    "relative_path": "agd_talk_group/3619_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "阿尔丹 (NpcGroup 3620)",
+    "id": 3620,
+    "relative_path": "agd_talk_group/3620_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "古尔林 (NpcGroup 3621)",
+    "id": 3621,
+    "relative_path": "agd_talk_group/3621_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "萨姆博尔 (NpcGroup 3622)",
+    "id": 3622,
+    "relative_path": "agd_talk_group/3622_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "泽尔娜娅 (NpcGroup 3623)",
+    "id": 3623,
+    "relative_path": "agd_talk_group/3623_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "巴尔萨 (NpcGroup 3624)",
+    "id": 3624,
+    "relative_path": "agd_talk_group/3624_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "妮莉柯 (NpcGroup 3625)",
+    "id": 3625,
+    "relative_path": "agd_talk_group/3625_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "奥雷夫 (NpcGroup 3626)",
+    "id": 3626,
+    "relative_path": "agd_talk_group/3626_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "苏尔科 (NpcGroup 3627)",
+    "id": 3627,
+    "relative_path": "agd_talk_group/3627_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "诺什娜 (NpcGroup 3628)",
+    "id": 3628,
+    "relative_path": "agd_talk_group/3628_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "埃斯布兰 (NpcGroup 3629)",
+    "id": 3629,
+    "relative_path": "agd_talk_group/3629_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "弗拉斯特 (NpcGroup 3630)",
+    "id": 3630,
+    "relative_path": "agd_talk_group/3630_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "法尔洛夫 (NpcGroup 3631)",
+    "id": 3631,
+    "relative_path": "agd_talk_group/3631_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "雅昆 (NpcGroup 3632)",
+    "id": 3632,
+    "relative_path": "agd_talk_group/3632_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "普拉泽娜 (NpcGroup 3633)",
+    "id": 3633,
+    "relative_path": "agd_talk_group/3633_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "拉夫娜娅 (NpcGroup 3634)",
+    "id": 3634,
+    "relative_path": "agd_talk_group/3634_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "莎别夏 (NpcGroup 3635)",
+    "id": 3635,
+    "relative_path": "agd_talk_group/3635_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "阿斯瓦塔玛 (NpcGroup 3636)",
+    "id": 3636,
+    "relative_path": "agd_talk_group/3636_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "莱斯卡娅 (NpcGroup 3637)",
+    "id": 3637,
+    "relative_path": "agd_talk_group/3637_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "亚什娜 (NpcGroup 3638)",
+    "id": 3638,
+    "relative_path": "agd_talk_group/3638_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "库拉莎娃 (NpcGroup 3639)",
+    "id": 3639,
+    "relative_path": "agd_talk_group/3639_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "阿斯穆德 (NpcGroup 3640)",
+    "id": 3640,
+    "relative_path": "agd_talk_group/3640_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "法茜薇卡 (NpcGroup 3641)",
+    "id": 3641,
+    "relative_path": "agd_talk_group/3641_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "雅尔雯 (NpcGroup 3642)",
+    "id": 3642,
+    "relative_path": "agd_talk_group/3642_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "茨尔诺耶 (NpcGroup 3643)",
+    "id": 3643,
+    "relative_path": "agd_talk_group/3643_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "弗雷拉夫 (NpcGroup 3644)",
+    "id": 3644,
+    "relative_path": "agd_talk_group/3644_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "昆纳斯特 (NpcGroup 3645)",
+    "id": 3645,
+    "relative_path": "agd_talk_group/3645_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "克萨莉 (NpcGroup 3646)",
+    "id": 3646,
+    "relative_path": "agd_talk_group/3646_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "克拉诺夫 (NpcGroup 3647)",
+    "id": 3647,
+    "relative_path": "agd_talk_group/3647_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "芙莱斯妲 (NpcGroup 3648)",
+    "id": 3648,
+    "relative_path": "agd_talk_group/3648_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "乌列布 (NpcGroup 3649)",
+    "id": 3649,
+    "relative_path": "agd_talk_group/3649_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "帕尔诺夫 (NpcGroup 3650)",
+    "id": 3650,
+    "relative_path": "agd_talk_group/3650_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "玛柳什卡 (NpcGroup 3651)",
+    "id": 3651,
+    "relative_path": "agd_talk_group/3651_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "洛维娜 (NpcGroup 3652)",
+    "id": 3652,
+    "relative_path": "agd_talk_group/3652_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "奥特温 (NpcGroup 3653)",
+    "id": 3653,
+    "relative_path": "agd_talk_group/3653_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "普鲁斯坚 (NpcGroup 3654)",
+    "id": 3654,
+    "relative_path": "agd_talk_group/3654_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "伊捷格尔妲 (NpcGroup 3655)",
+    "id": 3655,
+    "relative_path": "agd_talk_group/3655_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "柯萨菈 (NpcGroup 3656)",
+    "id": 3656,
+    "relative_path": "agd_talk_group/3656_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "梅斯特温 (NpcGroup 3657)",
+    "id": 3657,
+    "relative_path": "agd_talk_group/3657_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "卢埃德 (NpcGroup 3658)",
+    "id": 3658,
+    "relative_path": "agd_talk_group/3658_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "希赫贝恩 (NpcGroup 3659)",
+    "id": 3659,
+    "relative_path": "agd_talk_group/3659_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "萨尔金 (NpcGroup 3660)",
+    "id": 3660,
+    "relative_path": "agd_talk_group/3660_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "苏比什 (NpcGroup 3661)",
+    "id": 3661,
+    "relative_path": "agd_talk_group/3661_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "哈尔瓦德 (NpcGroup 3662)",
+    "id": 3662,
+    "relative_path": "agd_talk_group/3662_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "霍斯德韦特 (NpcGroup 3663)",
+    "id": 3663,
+    "relative_path": "agd_talk_group/3663_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "穆尔叶瓦 (NpcGroup 3664)",
+    "id": 3664,
+    "relative_path": "agd_talk_group/3664_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "莫罗娃 (NpcGroup 3665)",
+    "id": 3665,
+    "relative_path": "agd_talk_group/3665_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "伊内格尔德 (NpcGroup 3666)",
+    "id": 3666,
+    "relative_path": "agd_talk_group/3666_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "霍芙维娜 (NpcGroup 3667)",
+    "id": 3667,
+    "relative_path": "agd_talk_group/3667_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "埃雯德 (NpcGroup 3668)",
+    "id": 3668,
+    "relative_path": "agd_talk_group/3668_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "达戈尔 (NpcGroup 3669)",
+    "id": 3669,
+    "relative_path": "agd_talk_group/3669_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "别兹普里穆 (NpcGroup 3670)",
+    "id": 3670,
+    "relative_path": "agd_talk_group/3670_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "基托 (NpcGroup 3671)",
+    "id": 3671,
+    "relative_path": "agd_talk_group/3671_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "穆特 (NpcGroup 3672)",
+    "id": 3672,
+    "relative_path": "agd_talk_group/3672_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "布雷蒂拉 (NpcGroup 3673)",
+    "id": 3673,
+    "relative_path": "agd_talk_group/3673_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "雅诺赫 (NpcGroup 3674)",
+    "id": 3674,
+    "relative_path": "agd_talk_group/3674_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "科瓦列克 (NpcGroup 3675)",
+    "id": 3675,
+    "relative_path": "agd_talk_group/3675_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "托尔诺夫 (NpcGroup 3676)",
+    "id": 3676,
+    "relative_path": "agd_talk_group/3676_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "库茨尼科 (NpcGroup 3677)",
+    "id": 3677,
+    "relative_path": "agd_talk_group/3677_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "莱斯特克 (NpcGroup 3678)",
+    "id": 3678,
+    "relative_path": "agd_talk_group/3678_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "格洛瓦茨 (NpcGroup 3679)",
+    "id": 3679,
+    "relative_path": "agd_talk_group/3679_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "察达尔 (NpcGroup 3680)",
+    "id": 3680,
+    "relative_path": "agd_talk_group/3680_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "布格切娜 (NpcGroup 3681)",
+    "id": 3681,
+    "relative_path": "agd_talk_group/3681_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "塞德里茨 (NpcGroup 3682)",
+    "id": 3682,
+    "relative_path": "agd_talk_group/3682_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "库济米奇 (NpcGroup 3683)",
+    "id": 3683,
+    "relative_path": "agd_talk_group/3683_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "托霞 (NpcGroup 3684)",
+    "id": 3684,
+    "relative_path": "agd_talk_group/3684_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "科斯特卡 (NpcGroup 3685)",
+    "id": 3685,
+    "relative_path": "agd_talk_group/3685_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "斯特凡 (NpcGroup 3686)",
+    "id": 3686,
+    "relative_path": "agd_talk_group/3686_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "梅托 (NpcGroup 3687)",
+    "id": 3687,
+    "relative_path": "agd_talk_group/3687_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "西布里德 (NpcGroup 3688)",
+    "id": 3688,
+    "relative_path": "agd_talk_group/3688_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "特奥非尔 (NpcGroup 3689)",
+    "id": 3689,
+    "relative_path": "agd_talk_group/3689_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "梅尔佐娃 (NpcGroup 3690)",
+    "id": 3690,
+    "relative_path": "agd_talk_group/3690_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "利什科娃 (NpcGroup 3691)",
+    "id": 3691,
+    "relative_path": "agd_talk_group/3691_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "西科拉 (NpcGroup 3692)",
+    "id": 3692,
+    "relative_path": "agd_talk_group/3692_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "罗格沃德 (NpcGroup 3693)",
+    "id": 3693,
+    "relative_path": "agd_talk_group/3693_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "莉布莎 (NpcGroup 3694)",
+    "id": 3694,
+    "relative_path": "agd_talk_group/3694_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "齐曼格娃 (NpcGroup 3695)",
+    "id": 3695,
+    "relative_path": "agd_talk_group/3695_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "安辛格 (NpcGroup 3696)",
+    "id": 3696,
+    "relative_path": "agd_talk_group/3696_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "采绿 (NpcGroup 3697)",
+    "id": 3697,
+    "relative_path": "agd_talk_group/3697_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "施密丁 (NpcGroup 3698)",
+    "id": 3698,
+    "relative_path": "agd_talk_group/3698_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "菲里刻 (NpcGroup 3699)",
+    "id": 3699,
+    "relative_path": "agd_talk_group/3699_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "罗德亚 (NpcGroup 3700)",
+    "id": 3700,
+    "relative_path": "agd_talk_group/3700_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "托托尔 (NpcGroup 3701)",
+    "id": 3701,
+    "relative_path": "agd_talk_group/3701_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "「白雪」 (NpcGroup 3702)",
+    "id": 3702,
+    "relative_path": "agd_talk_group/3702_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "科斯特卡 (NpcGroup 3703)",
+    "id": 3703,
+    "relative_path": "agd_talk_group/3703_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "齐曼格娃 (NpcGroup 3704)",
+    "id": 3704,
+    "relative_path": "agd_talk_group/3704_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "普列妮策 (NpcGroup 3705)",
+    "id": 3705,
+    "relative_path": "agd_talk_group/3705_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "柳希克 (NpcGroup 3706)",
+    "id": 3706,
+    "relative_path": "agd_talk_group/3706_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "洛柯蒂 (NpcGroup 3707)",
+    "id": 3707,
+    "relative_path": "agd_talk_group/3707_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "宇佐 (NpcGroup 3708)",
+    "id": 3708,
+    "relative_path": "agd_talk_group/3708_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "瓦伊迪科 (NpcGroup 3709)",
+    "id": 3709,
+    "relative_path": "agd_talk_group/3709_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "采绿 (NpcGroup 3710)",
+    "id": 3710,
+    "relative_path": "agd_talk_group/3710_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "罗德亚 (NpcGroup 3711)",
+    "id": 3711,
+    "relative_path": "agd_talk_group/3711_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "普列妮策 (NpcGroup 3712)",
+    "id": 3712,
+    "relative_path": "agd_talk_group/3712_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "柳希克 (NpcGroup 3713)",
+    "id": 3713,
+    "relative_path": "agd_talk_group/3713_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "里亚布娜 (NpcGroup 3715)",
+    "id": 3715,
+    "relative_path": "agd_talk_group/3715_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "布拉佐夫 (NpcGroup 3716)",
+    "id": 3716,
+    "relative_path": "agd_talk_group/3716_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "卡尔金 (NpcGroup 3717)",
+    "id": 3717,
+    "relative_path": "agd_talk_group/3717_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "费希娜 (NpcGroup 3718)",
+    "id": 3718,
+    "relative_path": "agd_talk_group/3718_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "恰尔娜娅 (NpcGroup 3719)",
+    "id": 3719,
+    "relative_path": "agd_talk_group/3719_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "格拉诺夫 (NpcGroup 3720)",
+    "id": 3720,
+    "relative_path": "agd_talk_group/3720_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "沃杨维达 (NpcGroup 3721)",
+    "id": 3721,
+    "relative_path": "agd_talk_group/3721_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "纳沃佳 (NpcGroup 3722)",
+    "id": 3722,
+    "relative_path": "agd_talk_group/3722_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "奥布勒诺 (NpcGroup 3723)",
+    "id": 3723,
+    "relative_path": "agd_talk_group/3723_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "赫勒白杨 (NpcGroup 3724)",
+    "id": 3724,
+    "relative_path": "agd_talk_group/3724_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "什库尔 (NpcGroup 3725)",
+    "id": 3725,
+    "relative_path": "agd_talk_group/3725_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "巴崔克 (NpcGroup 3726)",
+    "id": 3726,
+    "relative_path": "agd_talk_group/3726_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "泽别塞克 (NpcGroup 3727)",
+    "id": 3727,
+    "relative_path": "agd_talk_group/3727_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "米提亚 (NpcGroup 3728)",
+    "id": 3728,
+    "relative_path": "agd_talk_group/3728_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "达妮卡 (NpcGroup 3729)",
+    "id": 3729,
+    "relative_path": "agd_talk_group/3729_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "「大剑灵」 (NpcGroup 3730)",
     "id": 3730,
     "relative_path": "agd_talk_group/3730_NpcGroup.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "达妮卡 (NpcGroup 3731)",
+    "id": 3731,
+    "relative_path": "agd_talk_group/3731_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "米提亚 (NpcGroup 3732)",
+    "id": 3732,
+    "relative_path": "agd_talk_group/3732_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "瓦列里 (NpcGroup 3733)",
+    "id": 3733,
+    "relative_path": "agd_talk_group/3733_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "沃雅妮莎 (NpcGroup 3734)",
+    "id": 3734,
+    "relative_path": "agd_talk_group/3734_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "薇斯纳 (NpcGroup 3735)",
+    "id": 3735,
+    "relative_path": "agd_talk_group/3735_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "奥黛塔 (NpcGroup 3736)",
+    "id": 3736,
+    "relative_path": "agd_talk_group/3736_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "博戈柳博夫 (NpcGroup 3783)",
+    "id": 3783,
+    "relative_path": "agd_talk_group/3783_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "格尔沃菈 (NpcGroup 3784)",
+    "id": 3784,
+    "relative_path": "agd_talk_group/3784_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "遗留在营地中的手记 (NpcGroup 3816)",
+    "id": 3816,
+    "relative_path": "agd_talk_group/3816_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "观察遗骸 (NpcGroup 3817)",
+    "id": 3817,
+    "relative_path": "agd_talk_group/3817_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "临时告示板 (NpcGroup 3818)",
+    "id": 3818,
+    "relative_path": "agd_talk_group/3818_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -55317,7 +57173,7 @@
     "id": 7413,
     "relative_path": "agd_talk_group/7413_NpcGroup.txt",
     "min_version": "7.0",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -55341,7 +57197,7 @@
     "id": 7416,
     "relative_path": "agd_talk_group/7416_NpcGroup.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -57153,6 +59009,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "七天神像 (NpcGroup 7680)",
+    "id": 7680,
+    "relative_path": "agd_talk_group/7680_NpcGroup.txt",
+    "min_version": "1.4",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "七天神像 (NpcGroup 7681)",
+    "id": 7681,
+    "relative_path": "agd_talk_group/7681_NpcGroup.txt",
+    "min_version": "1.4",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "托萨利斯 (NpcGroup 7682)",
     "id": 7682,
     "relative_path": "agd_talk_group/7682_NpcGroup.txt",
@@ -57485,7 +59357,7 @@
     "id": 7808,
     "relative_path": "agd_talk_group/7808_NpcGroup.txt",
     "min_version": "7.1",
-    "max_version": "7.1"
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -57886,6 +59758,62 @@
     "relative_path": "agd_talk_group/7891_NpcGroup.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "塞泽娜 (NpcGroup 7892)",
+    "id": 7892,
+    "relative_path": "agd_talk_group/7892_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "托伊沃 (NpcGroup 7893)",
+    "id": 7893,
+    "relative_path": "agd_talk_group/7893_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "拉蒂穆 (NpcGroup 7894)",
+    "id": 7894,
+    "relative_path": "agd_talk_group/7894_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "波赫娜 (NpcGroup 7895)",
+    "id": 7895,
+    "relative_path": "agd_talk_group/7895_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "科洛托夫 (NpcGroup 7896)",
+    "id": 7896,
+    "relative_path": "agd_talk_group/7896_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "特伦多夫 (NpcGroup 7897)",
+    "id": 7897,
+    "relative_path": "agd_talk_group/7897_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "科洛夫 (NpcGroup 7898)",
+    "id": 7898,
+    "relative_path": "agd_talk_group/7898_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -58953,6 +60881,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "瓦列里 - 尘歌壶 (NpcGroup 9138)",
+    "id": 9138,
+    "relative_path": "agd_talk_group/9138_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "米提亚 - 尘歌壶 (NpcGroup 9139)",
+    "id": 9139,
+    "relative_path": "agd_talk_group/9139_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "阿乔 (NpcGroup 9299)",
     "id": 9299,
     "relative_path": "agd_talk_group/9299_NpcGroup.txt",
@@ -59921,6 +61865,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "米提亚 - 幻想真境剧诗 (NpcGroup 9420)",
+    "id": 9420,
+    "relative_path": "agd_talk_group/9420_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "瓦列里 - 幻想真境剧诗 (NpcGroup 9421)",
+    "id": 9421,
+    "relative_path": "agd_talk_group/9421_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "小狼 (NpcGroup 9500)",
     "id": 9500,
     "relative_path": "agd_talk_group/9500_NpcGroup.txt",
@@ -60790,6 +62750,14 @@
     "relative_path": "agd_talk_group/9611_NpcGroup.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "法尔伽 - 七圣召唤 (NpcGroup 9612)",
+    "id": 9612,
+    "relative_path": "agd_talk_group/9612_NpcGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_talk_group",
@@ -63493,7 +65461,15 @@
     "id": 8,
     "relative_path": "agd_blossom/8_矿物富集点_-_至冬.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_activity",
+    "title": "压力方块粉碎计划",
+    "id": 5352,
+    "relative_path": "agd_activity/5352_压力方块粉碎计划.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_book",
@@ -64006,6 +65982,14 @@
     "relative_path": "agd_book/1076_至冬国通史.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_book",
+    "title": "至冬国通史补编",
+    "id": 1077,
+    "relative_path": "agd_book/1077_至冬国通史补编.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_book",
@@ -65918,6 +67902,182 @@
     "relative_path": "agd_book/201308_奥古洛夫镇下水道设计方案.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_book",
+    "title": "调查者的手札·其二",
+    "id": 201309,
+    "relative_path": "agd_book/201309_调查者的手札其二.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "凌乱的笔记",
+    "id": 201310,
+    "relative_path": "agd_book/201310_凌乱的笔记.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "信件副本",
+    "id": 201318,
+    "relative_path": "agd_book/201318_信件副本.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "可疑的广告",
+    "id": 201319,
+    "relative_path": "agd_book/201319_可疑的广告.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "报纸夹缝",
+    "id": 201320,
+    "relative_path": "agd_book/201320_报纸夹缝.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "古老遗民的手记",
+    "id": 201321,
+    "relative_path": "agd_book/201321_古老遗民的手记.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "调查者的手札·其一",
+    "id": 201322,
+    "relative_path": "agd_book/201322_调查者的手札其一.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "《在如翼的山峰之中》",
+    "id": 201323,
+    "relative_path": "agd_book/201323_在如翼的山峰之中.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "《在「谧源所」进行研究的时日》",
+    "id": 201324,
+    "relative_path": "agd_book/201324_在谧源所进行研究的时日.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "尘封已久的信件·其一",
+    "id": 201325,
+    "relative_path": "agd_book/201325_尘封已久的信件其一.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "尘封已久的信件·其二",
+    "id": 201326,
+    "relative_path": "agd_book/201326_尘封已久的信件其二.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "散落的敕书",
+    "id": 201327,
+    "relative_path": "agd_book/201327_散落的敕书.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "散落的信件",
+    "id": 201328,
+    "relative_path": "agd_book/201328_散落的信件.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "染血的信件",
+    "id": 201329,
+    "relative_path": "agd_book/201329_染血的信件.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "白与黑",
+    "id": 201333,
+    "relative_path": "agd_book/201333_白与黑.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "渊兽之心",
+    "id": 201334,
+    "relative_path": "agd_book/201334_渊兽之心.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "至冬先驱报",
+    "id": 201335,
+    "relative_path": "agd_book/201335_至冬先驱报.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "至冬先驱报",
+    "id": 201336,
+    "relative_path": "agd_book/201336_至冬先驱报.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "案件档案·其一",
+    "id": 201337,
+    "relative_path": "agd_book/201337_案件档案其一.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "案件档案·其二",
+    "id": 201338,
+    "relative_path": "agd_book/201338_案件档案其二.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "案件档案·其三",
+    "id": 201339,
+    "relative_path": "agd_book/201339_案件档案其三.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "案件档案·其四",
+    "id": 201340,
+    "relative_path": "agd_book/201340_案件档案其四.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
   },
   {
     "category": "agd_book",
@@ -72393,6 +74553,14 @@
   },
   {
     "category": "agd_weapon",
+    "title": "秘星典谕",
+    "id": 14525,
+    "relative_path": "agd_weapon/14525_秘星典谕.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_weapon",
     "title": "猎弓",
     "id": 15101,
     "relative_path": "agd_weapon/15101_猎弓.txt",
@@ -72942,6 +75110,14 @@
     "relative_path": "agd_wings/310018_暇生一聚之翼.txt",
     "min_version": "6.0",
     "max_version": "6.0"
+  },
+  {
+    "category": "agd_wings",
+    "title": "星苍冬凌之翼",
+    "id": 310019,
+    "relative_path": "agd_wings/310019_星苍冬凌之翼.txt",
+    "min_version": "7.1",
+    "max_version": "7.1"
   },
   {
     "category": "agd_costume",
