@@ -520,6 +520,22 @@
     "max_version": "7.0"
   },
   {
+    "category": "agd_artifact_set",
+    "title": "Epochal Advent",
+    "id": 15049,
+    "relative_path": "agd_artifact_set/15049_Epochal_Advent.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_artifact_set",
+    "title": "Empyrean Sojourn",
+    "id": 15050,
+    "relative_path": "agd_artifact_set/15050_Empyrean_Sojourn.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
     "category": "agd_creature",
     "title": "The Abyss",
     "id": 62283044650572,
@@ -557,7 +573,7 @@
     "id": 20075174380011,
     "relative_path": "agd_creature/20075174380011_CODEX_SUBTYPE_BEAST.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_creature",
@@ -565,7 +581,7 @@
     "id": 186563507402940,
     "relative_path": "agd_creature/186563507402940_CODEX_SUBTYPE_BOSS.txt",
     "min_version": "1.4",
-    "max_version": "6.6"
+    "max_version": "7.3"
   },
   {
     "category": "agd_creature",
@@ -2558,6 +2574,46 @@
     "relative_path": "agd_quest/7031_A_Step_Toward_the_Future.txt",
     "min_version": "7.2",
     "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Parting Gift",
+    "id": 7033,
+    "relative_path": "agd_quest/7033_A_Parting_Gift.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The End Draws Near",
+    "id": 7034,
+    "relative_path": "agd_quest/7034_The_End_Draws_Near.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Grief",
+    "id": 7035,
+    "relative_path": "agd_quest/7035_Grief.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Continuation of Fate",
+    "id": 7036,
+    "relative_path": "agd_quest/7036_The_Continuation_of_Fate.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Beneath the Pale Star's Radiance",
+    "id": 7037,
+    "relative_path": "agd_quest/7037_Beneath_the_Pale_Stars_Radiance.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_quest",
@@ -9377,6 +9433,30 @@
   },
   {
     "category": "agd_quest",
+    "title": "A Rite Dedicated to The Hero",
+    "id": 40255,
+    "relative_path": "agd_quest/40255_A_Rite_Dedicated_to_The_Hero.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Lost in an Unwaking Dream",
+    "id": 40256,
+    "relative_path": "agd_quest/40256_Lost_in_an_Unwaking_Dream.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Song Lingering in the Wind",
+    "id": 40257,
+    "relative_path": "agd_quest/40257_A_Song_Lingering_in_the_Wind.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
     "title": "One Giant Step for Alchemy?",
     "id": 40911,
     "relative_path": "agd_quest/40911_One_Giant_Step_for_Alchemy.txt",
@@ -10406,6 +10486,14 @@
     "relative_path": "agd_quest/70143_When_the_Trail_Goes_Cold.txt",
     "min_version": "1.5",
     "max_version": "1.5"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Wind's Refrain, the Flower's Name: Echoes",
+    "id": 70171,
+    "relative_path": "agd_quest/70171_The_Winds_Refrain_the_Flowers_Name_Echoes.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_quest",
@@ -17121,6 +17209,14 @@
   },
   {
     "category": "agd_quest",
+    "title": "The Logic of \"Differences\"",
+    "id": 74699,
+    "relative_path": "agd_quest/74699_The_Logic_of_Differences.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
     "title": "Elegance? Safety First!",
     "id": 74700,
     "relative_path": "agd_quest/74700_Elegance_Safety_First.txt",
@@ -17254,6 +17350,14 @@
     "relative_path": "agd_quest/74716_Betterments_in_Aquatic_Circumstances.txt",
     "min_version": "6.7",
     "max_version": "6.7"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Logic of Differences: Interim Results",
+    "id": 74718,
+    "relative_path": "agd_quest/74718_Logic_of_Differences_Interim_Results.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_quest",
@@ -20033,6 +20137,54 @@
   },
   {
     "category": "agd_quest",
+    "title": "Palace Maid Special Training Program",
+    "id": 77259,
+    "relative_path": "agd_quest/77259_Palace_Maid_Special_Training_Program.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Between the Cups, Beyond the Answers",
+    "id": 77260,
+    "relative_path": "agd_quest/77260_Between_the_Cups_Beyond_the_Answers.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Art of Leaving No Trace",
+    "id": 77261,
+    "relative_path": "agd_quest/77261_The_Art_of_Leaving_No_Trace.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Spark Beyond the Frostblade",
+    "id": 77262,
+    "relative_path": "agd_quest/77262_A_Spark_Beyond_the_Frostblade.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "There's No One Right Answer",
+    "id": 77263,
+    "relative_path": "agd_quest/77263_Theres_No_One_Right_Answer.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Her Heart, Her Crown",
+    "id": 77264,
+    "relative_path": "agd_quest/77264_Her_Heart_Her_Crown.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
     "title": "Winner Takes All",
     "id": 77278,
     "relative_path": "agd_quest/77278_Winner_Takes_All.txt",
@@ -20377,6 +20529,54 @@
   },
   {
     "category": "agd_quest",
+    "title": "Snezhnaya: Rails, Steam, and Snow",
+    "id": 77689,
+    "relative_path": "agd_quest/77689_Snezhnaya_Rails_Steam_and_Snow.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "Zapolyarny Palace Open Day",
+    "id": 77690,
+    "relative_path": "agd_quest/77690_Zapolyarny_Palace_Open_Day.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "No One Can Catch Yesterday's Moonlight",
+    "id": 77691,
+    "relative_path": "agd_quest/77691_No_One_Can_Catch_Yesterdays_Moonlight.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "\"Grand Duke Tysyatsky\" Comes to Court",
+    "id": 77692,
+    "relative_path": "agd_quest/77692_Grand_Duke_Tysyatsky_Comes_to_Court.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The \"Pale Star\" Takes the Stage",
+    "id": 77693,
+    "relative_path": "agd_quest/77693_The_Pale_Star_Takes_the_Stage.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Tsaritsa's Chess Game (Finale)",
+    "id": 77694,
+    "relative_path": "agd_quest/77694_The_Tsaritsas_Chess_Game_Finale.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
     "title": "A Product to Remember",
     "id": 77697,
     "relative_path": "agd_quest/77697_A_Product_to_Remember.txt",
@@ -20390,6 +20590,22 @@
     "relative_path": "agd_quest/77699_Forceful_Freeze_Frames.txt",
     "min_version": "7.2",
     "max_version": "7.2"
+  },
+  {
+    "category": "agd_quest",
+    "title": "A Letter From the Grenadiers",
+    "id": 77701,
+    "relative_path": "agd_quest/77701_A_Letter_From_the_Grenadiers.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_quest",
+    "title": "The Grenadiers' Momentum",
+    "id": 77702,
+    "relative_path": "agd_quest/77702_The_Grenadiers_Momentum.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_quest",
@@ -21721,11 +21937,27 @@
   },
   {
     "category": "agd_character_story",
+    "title": "Danica",
+    "id": 10000147,
+    "relative_path": "agd_character_story/10000147_Danica.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_character_story",
     "title": "Alyosha",
     "id": 10000148,
     "relative_path": "agd_character_story/10000148_Alyosha.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_character_story",
+    "title": "Anastasya",
+    "id": 10000149,
+    "relative_path": "agd_character_story/10000149_Anastasya.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_character_story",
@@ -23185,6 +23417,22 @@
   },
   {
     "category": "agd_subtitle",
+    "title": "A Song Lingering in the Wind (Cs_Natlan_EQ4025722_NSX_Boy)",
+    "id": 120527996676657,
+    "relative_path": "agd_subtitle/120527996676657_Cs_Natlan_EQ4025722_NSX_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "A Song Lingering in the Wind (Cs_Natlan_EQ4025722_NSX_Girl)",
+    "id": 256300065457810,
+    "relative_path": "agd_subtitle/256300065457810_Cs_Natlan_EQ4025722_NSX_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
     "title": "The Last Turnfire Night (Cs_Natlan_LQ150041301_SSW_Boy)",
     "id": 129151649149016,
     "relative_path": "agd_subtitle/129151649149016_Cs_Natlan_LQ150041301_SSW_Boy_EN.txt",
@@ -24161,6 +24409,278 @@
   },
   {
     "category": "agd_subtitle",
+    "title": "A Parting Gift (Cs_ZD_AQ703333_KDS_Boy)",
+    "id": 187106675030057,
+    "relative_path": "agd_subtitle/187106675030057_Cs_ZD_AQ703333_KDS_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "A Parting Gift (Cs_ZD_AQ703333_KDS_Girl)",
+    "id": 98916167993861,
+    "relative_path": "agd_subtitle/98916167993861_Cs_ZD_AQ703333_KDS_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "The End Draws Near (Cs_ZD_AQ703418_FRZ_Boy)",
+    "id": 20961790932569,
+    "relative_path": "agd_subtitle/20961790932569_Cs_ZD_AQ703418_FRZ_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "The End Draws Near (Cs_ZD_AQ703418_FRZ_Girl)",
+    "id": 156759911160549,
+    "relative_path": "agd_subtitle/156759911160549_Cs_ZD_AQ703418_FRZ_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Grief (Cs_ZD_AQ703508_MPF_Boy)",
+    "id": 254754767296884,
+    "relative_path": "agd_subtitle/254754767296884_Cs_ZD_AQ703508_MPF_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Grief (Cs_ZD_AQ703508_MPF_Girl)",
+    "id": 192770997056343,
+    "relative_path": "agd_subtitle/192770997056343_Cs_ZD_AQ703508_MPF_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Grief (Cs_ZD_AQ703510_MPS_Boy)",
+    "id": 268980841439741,
+    "relative_path": "agd_subtitle/268980841439741_Cs_ZD_AQ703510_MPS_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Grief (Cs_ZD_AQ703510_MPS_Girl)",
+    "id": 36890809358249,
+    "relative_path": "agd_subtitle/36890809358249_Cs_ZD_AQ703510_MPS_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "The Continuation of Fate (Cs_ZD_AQ703601_RAK_Boy)",
+    "id": 10685593888069,
+    "relative_path": "agd_subtitle/10685593888069_Cs_ZD_AQ703601_RAK_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "The Continuation of Fate (Cs_ZD_AQ703601_RAK_Girl)",
+    "id": 256927657189782,
+    "relative_path": "agd_subtitle/256927657189782_Cs_ZD_AQ703601_RAK_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "The Continuation of Fate (Cs_ZD_AQ70361001_AW_Boy)",
+    "id": 241681245403546,
+    "relative_path": "agd_subtitle/241681245403546_Cs_ZD_AQ70361001_AW_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "The Continuation of Fate (Cs_ZD_AQ70361001_AW_Girl)",
+    "id": 239587365231484,
+    "relative_path": "agd_subtitle/239587365231484_Cs_ZD_AQ70361001_AW_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ703703_BCM_Boy)",
+    "id": 18843928473949,
+    "relative_path": "agd_subtitle/18843928473949_Cs_ZD_AQ703703_BCM_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ703703_BCM_Girl)",
+    "id": 122497661860210,
+    "relative_path": "agd_subtitle/122497661860210_Cs_ZD_AQ703703_BCM_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370501_AOPF)",
+    "id": 232436551876647,
+    "relative_path": "agd_subtitle/232436551876647_Cs_ZD_AQ70370501_AOPF_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370501_AOP)",
+    "id": 9751608317110,
+    "relative_path": "agd_subtitle/9751608317110_Cs_ZD_AQ70370501_AOP_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370502_AOPF)",
+    "id": 101091097065091,
+    "relative_path": "agd_subtitle/101091097065091_Cs_ZD_AQ70370502_AOPF_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370502_AOP)",
+    "id": 48904904131792,
+    "relative_path": "agd_subtitle/48904904131792_Cs_ZD_AQ70370502_AOP_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370503_AOPF)",
+    "id": 277076347537857,
+    "relative_path": "agd_subtitle/277076347537857_Cs_ZD_AQ70370503_AOPF_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370503_AOP)",
+    "id": 32782255993271,
+    "relative_path": "agd_subtitle/32782255993271_Cs_ZD_AQ70370503_AOP_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370504_AOPF)",
+    "id": 55732193359817,
+    "relative_path": "agd_subtitle/55732193359817_Cs_ZD_AQ70370504_AOPF_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370504_AOP)",
+    "id": 268065702937772,
+    "relative_path": "agd_subtitle/268065702937772_Cs_ZD_AQ70370504_AOP_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370505_AOP)",
+    "id": 41009354015748,
+    "relative_path": "agd_subtitle/41009354015748_Cs_ZD_AQ70370505_AOP_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370506_AOP)",
+    "id": 94522108373248,
+    "relative_path": "agd_subtitle/94522108373248_Cs_ZD_AQ70370506_AOP_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370507_AOPF)",
+    "id": 262487095239268,
+    "relative_path": "agd_subtitle/262487095239268_Cs_ZD_AQ70370507_AOPF_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370507_AOP)",
+    "id": 258645625911744,
+    "relative_path": "agd_subtitle/258645625911744_Cs_ZD_AQ70370507_AOP_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370508_AOP_Boy)",
+    "id": 23113707007027,
+    "relative_path": "agd_subtitle/23113707007027_Cs_ZD_AQ70370508_AOP_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ70370508_AOP_Girl)",
+    "id": 117809629553852,
+    "relative_path": "agd_subtitle/117809629553852_Cs_ZD_AQ70370508_AOP_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ703707_TMS_Boy)",
+    "id": 117934230655452,
+    "relative_path": "agd_subtitle/117934230655452_Cs_ZD_AQ703707_TMS_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ703707_TMS_Girl)",
+    "id": 47699811795834,
+    "relative_path": "agd_subtitle/47699811795834_Cs_ZD_AQ703707_TMS_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ703708_KTM_Boy)",
+    "id": 80267346021752,
+    "relative_path": "agd_subtitle/80267346021752_Cs_ZD_AQ703708_KTM_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ703708_KTM_Girl)",
+    "id": 29907171023808,
+    "relative_path": "agd_subtitle/29907171023808_Cs_ZD_AQ703708_KTM_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ703710_APC_Boy)",
+    "id": 82706067874541,
+    "relative_path": "agd_subtitle/82706067874541_Cs_ZD_AQ703710_APC_Boy_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
+    "title": "Beneath the Pale Star's Radiance (Cs_ZD_AQ703710_APC_Girl)",
+    "id": 231345748163534,
+    "relative_path": "agd_subtitle/231345748163534_Cs_ZD_AQ703710_APC_Girl_EN.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_subtitle",
     "title": "MDAQ001_OPNew_Part1",
     "id": 9167164402989,
     "relative_path": "agd_subtitle/9167164402989_MDAQ001_OPNew_Part1_EN.txt",
@@ -24277,7 +24797,7 @@
     "id": 190325247802077,
     "relative_path": "agd_material_type/190325247802077_MATERIAL_AVATAR.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24285,7 +24805,7 @@
     "id": 137297451086922,
     "relative_path": "agd_material_type/137297451086922_MATERIAL_AVATAR_MATERIAL.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24293,7 +24813,7 @@
     "id": 259653658487469,
     "relative_path": "agd_material_type/259653658487469_MATERIAL_AVATAR_TALENT_MATERIAL.txt",
     "min_version": "6.0",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24341,7 +24861,7 @@
     "id": 254506843260946,
     "relative_path": "agd_material_type/254506843260946_MATERIAL_CHANGE_ORNAMENT.txt",
     "min_version": "7.2",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24357,7 +24877,7 @@
     "id": 187060639121257,
     "relative_path": "agd_material_type/187060639121257_MATERIAL_CHEST.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24389,7 +24909,7 @@
     "id": 50652477195009,
     "relative_path": "agd_material_type/50652477195009_MATERIAL_CONSUME.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24397,7 +24917,7 @@
     "id": 111173164905405,
     "relative_path": "agd_material_type/111173164905405_MATERIAL_CONSUME_BATCH_USE.txt",
     "min_version": "1.4",
-    "max_version": "7.0"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24501,7 +25021,7 @@
     "id": 73639432960531,
     "relative_path": "agd_material_type/73639432960531_MATERIAL_FOOD.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24509,7 +25029,7 @@
     "id": 209254765256800,
     "relative_path": "agd_material_type/209254765256800_MATERIAL_FURNITURE_FORMULA.txt",
     "min_version": "1.5",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24517,7 +25037,7 @@
     "id": 215612506766059,
     "relative_path": "agd_material_type/215612506766059_MATERIAL_FURNITURE_SUITE_FORMULA.txt",
     "min_version": "1.5",
-    "max_version": "6.7"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24525,7 +25045,7 @@
     "id": 29029886051170,
     "relative_path": "agd_material_type/29029886051170_MATERIAL_GCG_CARD.txt",
     "min_version": "3.3",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24541,7 +25061,7 @@
     "id": 99564974873906,
     "relative_path": "agd_material_type/99564974873906_MATERIAL_GCG_CARD_FACE.txt",
     "min_version": "3.3",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24653,7 +25173,7 @@
     "id": 143351245270949,
     "relative_path": "agd_material_type/143351245270949_MATERIAL_NAMECARD.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24701,7 +25221,7 @@
     "id": 32423615382224,
     "relative_path": "agd_material_type/32423615382224_MATERIAL_NONE.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24709,7 +25229,7 @@
     "id": 104328083823023,
     "relative_path": "agd_material_type/104328083823023_MATERIAL_NOTICE_ADD_HP.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24725,7 +25245,7 @@
     "id": 29118065750773,
     "relative_path": "agd_material_type/29118065750773_MATERIAL_PHOTOGRAPH_POSE.txt",
     "min_version": "4.7",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24773,7 +25293,7 @@
     "id": 266582649220109,
     "relative_path": "agd_material_type/266582649220109_MATERIAL_QUEST.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24869,7 +25389,7 @@
     "id": 28653025258412,
     "relative_path": "agd_material_type/28653025258412_MATERIAL_TALENT.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_material_type",
@@ -24957,7 +25477,7 @@
     "id": 0,
     "relative_path": "agd_achievement/0_Wonders_of_the_World.txt",
     "min_version": "1.4",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_achievement",
@@ -25521,17 +26041,17 @@
   },
   {
     "category": "agd_achievement",
-    "title": "Snezhnaya: Sacred city of ice and pale star (I)",
+    "title": "Snezhnaya: Pale Star's Sacred City of Ice (I)",
     "id": 69,
-    "relative_path": "agd_achievement/69_Snezhnaya_Sacred_city_of_ice_and_pale_star_I.txt",
+    "relative_path": "agd_achievement/69_Snezhnaya_Pale_Stars_Sacred_City_of_Ice_I.txt",
     "min_version": "7.0",
     "max_version": "7.0"
   },
   {
     "category": "agd_achievement",
-    "title": "Snezhnaya: Sacred City of Ice and Pale Star (II)",
+    "title": "Snezhnaya: Pale Star's Sacred City of Ice (II)",
     "id": 73,
-    "relative_path": "agd_achievement/73_Snezhnaya_Sacred_City_of_Ice_and_Pale_Star_II.txt",
+    "relative_path": "agd_achievement/73_Snezhnaya_Pale_Stars_Sacred_City_of_Ice_II.txt",
     "min_version": "7.2",
     "max_version": "7.2"
   },
@@ -26529,11 +27049,27 @@
   },
   {
     "category": "agd_voiceline",
+    "title": "Danica",
+    "id": 10000147,
+    "relative_path": "agd_voiceline/10000147_Danica.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_voiceline",
     "title": "Alyosha",
     "id": 10000148,
     "relative_path": "agd_voiceline/10000148_Alyosha.txt",
     "min_version": "7.0",
     "max_version": "7.0"
+  },
+  {
+    "category": "agd_voiceline",
+    "title": "Anastasya",
+    "id": 10000149,
+    "relative_path": "agd_voiceline/10000149_Anastasya.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_voiceline",
@@ -26862,6 +27398,14 @@
     "relative_path": "agd_talk_group/2051_ActivityGroup.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "The Wind's Refrain, the Flower's Name (ActivityGroup 2053)",
+    "id": 1000002053,
+    "relative_path": "agd_talk_group/2053_ActivityGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -27382,6 +27926,30 @@
     "relative_path": "agd_talk_group/5344_ActivityGroup.txt",
     "min_version": "7.1",
     "max_version": "7.1"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Stress Block Smashing Project (ActivityGroup 5352)",
+    "id": 1000005352,
+    "relative_path": "agd_talk_group/5352_ActivityGroup.txt",
+    "min_version": "7.2",
+    "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "A Study in Divergence (ActivityGroup 5355)",
+    "id": 1000005355,
+    "relative_path": "agd_talk_group/5355_ActivityGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Strategic Planning: Insightful Inquiry (ActivityGroup 5358)",
+    "id": 1000005358,
+    "relative_path": "agd_talk_group/5358_ActivityGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -28009,6 +28577,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "GadgetGroup - 13002_201162013",
+    "id": 13002201162013,
+    "relative_path": "agd_talk_group/13002_201162013_GadgetGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Danica / Morozova (GadgetGroup 13003_201162013)",
+    "id": 13003201162013,
+    "relative_path": "agd_talk_group/13003_201162013_GadgetGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Observe the fountain (GadgetGroup 13004_133402013)",
     "id": 13004133402013,
     "relative_path": "agd_talk_group/13004_133402013_GadgetGroup.txt",
@@ -28017,11 +28601,59 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "GadgetGroup - 13004_201162013",
+    "id": 13004201162013,
+    "relative_path": "agd_talk_group/13004_201162013_GadgetGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Observe the fountain (GadgetGroup 13007_133402013)",
     "id": 13007133402013,
     "relative_path": "agd_talk_group/13007_133402013_GadgetGroup.txt",
     "min_version": "4.0",
     "max_version": "4.0"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "GadgetGroup - 13007_201162013",
+    "id": 13007201162013,
+    "relative_path": "agd_talk_group/13007_201162013_GadgetGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "GadgetGroup - 13008_201162013",
+    "id": 13008201162013,
+    "relative_path": "agd_talk_group/13008_201162013_GadgetGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "GadgetGroup - 13009_201162013",
+    "id": 13009201162013,
+    "relative_path": "agd_talk_group/13009_201162013_GadgetGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "GadgetGroup - 13010_201162013",
+    "id": 13010201162013,
+    "relative_path": "agd_talk_group/13010_201162013_GadgetGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "GadgetGroup - 13011_201162013",
+    "id": 13011201162013,
+    "relative_path": "agd_talk_group/13011_201162013_GadgetGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -31553,6 +32185,14 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Someone's Offering of Wine (GadgetGroup 696009_133508696)",
+    "id": 696009133508696,
+    "relative_path": "agd_talk_group/696009_133508696_GadgetGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Notice of Maintenance Work on the Underground Heating System (GadgetGroup 7003_220373007)",
     "id": 7003220373007,
     "relative_path": "agd_talk_group/7003_220373007_GadgetGroup.txt",
@@ -34797,7 +35437,7 @@
     "id": 1646,
     "relative_path": "agd_talk_group/1646_NpcGroup.txt",
     "min_version": "1.4",
-    "max_version": "6.3"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -34805,7 +35445,7 @@
     "id": 1647,
     "relative_path": "agd_talk_group/1647_NpcGroup.txt",
     "min_version": "1.4",
-    "max_version": "6.3"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -35441,6 +36081,14 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Morozova (NpcGroup 17532)",
+    "id": 17532,
+    "relative_path": "agd_talk_group/17532_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Annick (NpcGroup 1754)",
     "id": 1754,
     "relative_path": "agd_talk_group/1754_NpcGroup.txt",
@@ -35545,6 +36193,14 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Danica (NpcGroup 17688)",
+    "id": 17688,
+    "relative_path": "agd_talk_group/17688_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Dmitriev (NpcGroup 1769)",
     "id": 1769,
     "relative_path": "agd_talk_group/1769_NpcGroup.txt",
@@ -35590,6 +36246,14 @@
     "relative_path": "agd_talk_group/1774_NpcGroup.txt",
     "min_version": "6.5",
     "max_version": "6.5"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Go to the battlefield (NpcGroup 17740)",
+    "id": 17740,
+    "relative_path": "agd_talk_group/17740_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -45781,7 +46445,7 @@
     "id": 3518,
     "relative_path": "agd_talk_group/3518_NpcGroup.txt",
     "min_version": "7.1",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -45789,7 +46453,7 @@
     "id": 3555,
     "relative_path": "agd_talk_group/3555_NpcGroup.txt",
     "min_version": "1.4",
-    "max_version": "7.1"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -47113,6 +47777,14 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Morozova (NpcGroup 3799)",
+    "id": 3799,
+    "relative_path": "agd_talk_group/3799_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Notes Left Behind at the Camp (NpcGroup 3816)",
     "id": 3816,
     "relative_path": "agd_talk_group/3816_NpcGroup.txt",
@@ -47134,6 +47806,14 @@
     "relative_path": "agd_talk_group/3818_NpcGroup.txt",
     "min_version": "7.2",
     "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Sit (NpcGroup 3819)",
+    "id": 3819,
+    "relative_path": "agd_talk_group/3819_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -57181,7 +57861,7 @@
     "id": 7413,
     "relative_path": "agd_talk_group/7413_NpcGroup.txt",
     "min_version": "7.0",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -60861,7 +61541,7 @@
     "id": 9134,
     "relative_path": "agd_talk_group/9134_NpcGroup.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -60869,7 +61549,7 @@
     "id": 9135,
     "relative_path": "agd_talk_group/9135_NpcGroup.txt",
     "min_version": "7.0",
-    "max_version": "7.0"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -60877,7 +61557,7 @@
     "id": 9136,
     "relative_path": "agd_talk_group/9136_NpcGroup.txt",
     "min_version": "7.1",
-    "max_version": "7.1"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -60885,7 +61565,7 @@
     "id": 9137,
     "relative_path": "agd_talk_group/9137_NpcGroup.txt",
     "min_version": "7.1",
-    "max_version": "7.1"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -60893,7 +61573,7 @@
     "id": 9138,
     "relative_path": "agd_talk_group/9138_NpcGroup.txt",
     "min_version": "7.2",
-    "max_version": "7.2"
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -60901,7 +61581,23 @@
     "id": 9139,
     "relative_path": "agd_talk_group/9139_NpcGroup.txt",
     "min_version": "7.2",
-    "max_version": "7.2"
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Anastasya - Serenitea Pot (NpcGroup 9140)",
+    "id": 9140,
+    "relative_path": "agd_talk_group/9140_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Danica - Serenitea Pot (NpcGroup 9141)",
+    "id": 9141,
+    "relative_path": "agd_talk_group/9141_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -61889,6 +62585,22 @@
   },
   {
     "category": "agd_talk_group",
+    "title": "Anastasya - Imaginarium Theater (NpcGroup 9422)",
+    "id": 9422,
+    "relative_path": "agd_talk_group/9422_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Danica - Imaginarium Theater (NpcGroup 9423)",
+    "id": 9423,
+    "relative_path": "agd_talk_group/9423_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_talk_group",
     "title": "Wolfy (NpcGroup 9500)",
     "id": 9500,
     "relative_path": "agd_talk_group/9500_NpcGroup.txt",
@@ -62766,6 +63478,14 @@
     "relative_path": "agd_talk_group/9612_NpcGroup.txt",
     "min_version": "7.2",
     "max_version": "7.2"
+  },
+  {
+    "category": "agd_talk_group",
+    "title": "Linnea - Genius Invokation TCG (NpcGroup 9613)",
+    "id": 9613,
+    "relative_path": "agd_talk_group/9613_NpcGroup.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_talk_group",
@@ -65472,14 +66192,6 @@
     "max_version": "7.2"
   },
   {
-    "category": "agd_activity",
-    "title": "Stress Block Smashing Project",
-    "id": 5352,
-    "relative_path": "agd_activity/5352_Stress_Block_Smashing_Project.txt",
-    "min_version": "7.2",
-    "max_version": "7.2"
-  },
-  {
     "category": "agd_book",
     "title": "The Fox in the Dandelion Sea",
     "id": 1,
@@ -67969,6 +68681,62 @@
   },
   {
     "category": "agd_book",
+    "title": "Palace Maid Special Training Program",
+    "id": 201311,
+    "relative_path": "agd_book/201311_Palace_Maid_Special_Training_Program.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_book",
+    "title": "Palace Maid Special Training Program",
+    "id": 201312,
+    "relative_path": "agd_book/201312_Palace_Maid_Special_Training_Program.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_book",
+    "title": "Morozova's Notes",
+    "id": 201313,
+    "relative_path": "agd_book/201313_Morozovas_Notes.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_book",
+    "title": "Morozova's Notes",
+    "id": 201314,
+    "relative_path": "agd_book/201314_Morozovas_Notes.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_book",
+    "title": "Morozova's Notes",
+    "id": 201315,
+    "relative_path": "agd_book/201315_Morozovas_Notes.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_book",
+    "title": "Morozova's Notes",
+    "id": 201316,
+    "relative_path": "agd_book/201316_Morozovas_Notes.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_book",
+    "title": "Postelnitskaya Court Housekeeping Manual",
+    "id": 201317,
+    "relative_path": "agd_book/201317_Postelnitskaya_Court_Housekeeping_Manual.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_book",
     "title": "Letter Copy",
     "id": 201318,
     "relative_path": "agd_book/201318_Letter_Copy.txt",
@@ -68126,6 +68894,22 @@
     "relative_path": "agd_book/201340_Case_Record_IV.txt",
     "min_version": "7.2",
     "max_version": "7.2"
+  },
+  {
+    "category": "agd_book",
+    "title": "A Letter from the Fatui",
+    "id": 201344,
+    "relative_path": "agd_book/201344_A_Letter_from_the_Fatui.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_book",
+    "title": "Morozova's Notes",
+    "id": 201345,
+    "relative_path": "agd_book/201345_Morozovas_Notes.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_book",
@@ -74057,6 +74841,14 @@
   },
   {
     "category": "agd_weapon",
+    "title": "Blazing Lionfang",
+    "id": 12438,
+    "relative_path": "agd_weapon/12438_Blazing_Lionfang.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
+  },
+  {
+    "category": "agd_weapon",
     "title": "Skyward Pride",
     "id": 12501,
     "relative_path": "agd_weapon/12501_Skyward_Pride.txt",
@@ -74142,6 +74934,14 @@
     "relative_path": "agd_weapon/12516_A_Teaspoon_of_Transcendence.txt",
     "min_version": "6.7",
     "max_version": "6.7"
+  },
+  {
+    "category": "agd_weapon",
+    "title": "Torrents of Spring",
+    "id": 12517,
+    "relative_path": "agd_weapon/12517_Torrents_of_Spring.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_weapon",
@@ -75350,6 +76150,14 @@
     "relative_path": "agd_weapon/15516_Golden_Frostbound_Oath.txt",
     "min_version": "6.5",
     "max_version": "6.5"
+  },
+  {
+    "category": "agd_weapon",
+    "title": "Silverdawn",
+    "id": 15517,
+    "relative_path": "agd_weapon/15517_Silverdawn.txt",
+    "min_version": "7.3",
+    "max_version": "7.3"
   },
   {
     "category": "agd_wings",
